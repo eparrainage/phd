@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: engineering, AI and computing</title>
   <id>urn:uuid:c13c8e4e-87af-5e7a-8dea-e68d91580eaa</id>
-  <updated>2026-11-26T00:00:00Z</updated>
+  <updated>2026-11-28T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD position AI-driven RAN management schemes for resilient &amp; sustainable 6G · Universiteit Twente (NL)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483709" rel="alternate" />
+    <id>urn:uuid:733911b3-bb37-5471-8b00-1928da4c83ca</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Universiteit Twente · Netherlands, NL · Deadline: 2026-12-31 · Topics: Electrical engineering, Artificial intelligence
+
+6G mobile networks are expected to support not only connectivity but also computing and sensing. This raises the question of how network infrastructure should be designed and operated to deliver all three functionalities, while placing resilience and sustainability at its core. The challenge is...</summary>
+  </entry>
   <entry>
     <title>PhD Position F/M Synthetic Network Traffic Generation for Intrusion Detection Evaluation · Inria (PIRAT) (FR)</title>
     <link href="https://jobs.inria.fr/public/classic/en/offres/2026-10752" rel="alternate" />
@@ -144,17 +155,6 @@ The PhD position will be in the framework of the ERC Starting Grant DYNASTY (Dyn
     <summary>Mila - Quebec AI Institute · France, FR · Deadline: 2026-12-02 · Topics: Artificial intelligence
 
 📣 PhD opportunity in Montréal — Human-Guided Evaluation of Generative AI SystemsHow can we evaluate AI systems in realistic situations—and decide which tests or expert judgments will provide the most valuable evidence about their risks?Together with Jackie Cheung, I am seeking a PhD candidate within...</summary>
-  </entry>
-  <entry>
-    <title>PhD Position Improving Symbolic AI through Learning and Reasoning · TU Delft (NL)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/480466" rel="alternate" />
-    <id>urn:uuid:7cda5973-fd5f-5723-8e0f-eee0e71407d5</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <category term="cybersecurity" label="Cybersecurity" />
-    <summary>TU Delft · Netherlands, NL · Deadline: 2026-11-27 · Topics: Artificial intelligence, Cybersecurity
-
-Join TU Delft in developing AI that thinks like a scientist Job descriptionWhile all the headlines are full of AI learning from massivve datasets, in this position you will investigate how can we teach machines to learn from tiny amounts of data. You will investigate how how can we achieve this goal...</summary>
   </entry>
   <entry>
     <title>PhD Student in Robotics and Artificial Intelligence · Luleå tekniska univeristet (SE)</title>
