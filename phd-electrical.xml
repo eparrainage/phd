@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Electrical engineering</title>
   <id>urn:uuid:f77c2582-b187-546d-b4bf-19071aa0493e</id>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-11-29T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>Doctoral student in Wideband Energy-Efficient FR3 Front-End Amplifiers for 6G · Chalmers University of Technology (SE)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483790" rel="alternate" />
+    <id>urn:uuid:5f631144-2ee2-5801-9c5a-896d48782dc0</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>Chalmers University of Technology · Sweden, SE · Deadline: 2027-01-10 · Topics: Electrical engineering
+
+Future 6G networks are expected to use the FR3 spectrum above 7 GHz, where radio front-ends must combine wide bandwidth, high linearity, frequency agility, and substantially improved energy efficiency. In this doctoral project, you will develop new gallium nitride (GaN) monolithic microwave...</summary>
+  </entry>
+  <entry>
+    <title>Doctoral student in high-performance circuit design · Chalmers University of Technology (SE)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483789" rel="alternate" />
+    <id>urn:uuid:4ac67026-a732-5484-a0ca-9c47b6b4f95c</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>Chalmers University of Technology · Sweden, SE · Deadline: 2027-01-10 · Topics: Electrical engineering
+
+Contribute to future wireless communication systems while pursuing your doctoral degree. You will develop high-speed CMOS circuits for electro-optical signal transmission in an international research project.Future 6G networks are expected to use the FR3 spectrum above 7 GHz, where radio front-ends...</summary>
+  </entry>
+  <entry>
+    <title>Doctoral student in Grid-Forming Converter Control for Distribution-Grid Applications · Chalmers University of Technology (SE)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483788" rel="alternate" />
+    <id>urn:uuid:0de2ea3c-335a-5cb4-b566-e65b5e93b6b7</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>Chalmers University of Technology · Sweden, SE · Deadline: 2026-12-31 · Topics: Electrical engineering
+
+Join us for an exciting and excellent Doctoral student journey to contribute to the future electric power systems! We are looking for a Doctoral student to join our team at the Division of Electric Power Engineering, Department of Electrical Engineering. Become part of our innovative group and...</summary>
+  </entry>
+  <entry>
+    <title>Doctoral student in Adaptive real-time operation of transmission and distribution systems · Chalmers University of Technology (SE)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483787" rel="alternate" />
+    <id>urn:uuid:9c848237-af4e-5fa2-a27d-bd40ac782197</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>Chalmers University of Technology · Sweden, SE · Deadline: 2026-12-31 · Topics: Electrical engineering
+
+Join us for an exciting and excellent Doctoral student journey to contribute to the future electric power systems! We are looking for a Doctoral student to join our team at the Division of Electric Power Engineering, Department of Electrical Engineering. Become part of our innovative group and...</summary>
+  </entry>
   <entry>
     <title>PhD position AI-driven RAN management schemes for resilient &amp; sustainable 6G · Universiteit Twente (NL)</title>
     <link href="https://euraxess.ec.europa.eu/jobs/483709" rel="alternate" />
