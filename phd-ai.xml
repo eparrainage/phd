@@ -2,10 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Artificial intelligence</title>
   <id>urn:uuid:0ba549f2-5dbb-5864-8d41-d2c85a37fc69</id>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-11-29T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Candidate in Reliability Science for AI-Enabled Systems · Department of Mechanical and Industrial Engineering (NO)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483568" rel="alternate" />
+    <id>urn:uuid:eedeb39f-e8d2-5de1-9a14-5f6e315c01a9</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Department of Mechanical and Industrial Engineering · Norway, NO · Deadline: 2027-01-10 · Topics: Artificial intelligence
+
+This is NTNUNTNU is a broad-based university with a technical-scientific profile and a focus in professional education. The university is located in three cities with headquarters in Trondheim.At NTNU, 8,6000 employees and 44,000 students work to create knowledge for a better world.You will find...</summary>
+  </entry>
+  <entry>
+    <title>PhD researcher on AI-assisted reverse engineering of integrated circuits (1 FTE) · Tilburg University (NL)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483388" rel="alternate" />
+    <id>urn:uuid:9079652d-e70d-5d20-af88-be2bfd170baa</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Tilburg University · Netherlands, NL · Deadline: 2027-01-31 · Topics: Electrical engineering, Artificial intelligence
+
+The Cognitive Science &amp; Artificial Intelligence Research Center at Tilburg University hosts the Secure Hardware Intelligence Extraction and Logic Deconstruction (SHIELD) research project, a scientific initiative focused on AI-assisted reverse engineering of integrated circuits for hardware assurance...</summary>
+  </entry>
+  <entry>
+    <title>PhD grant in Computer Vision · Institut de Robòtica i Informàtica Industrial (CSIC-UPC) (ES)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483362" rel="alternate" />
+    <id>urn:uuid:495690c0-a80c-5885-b830-c7bcd1a144c9</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Institut de Robòtica i Informàtica Industrial (CSIC-UPC) · Spain, ES · Deadline: 2026-12-10 · Topics: Artificial intelligence
+
+Official name: "Ajuts Joan Oró per a la contractació de personal investigador predoctoral en formació (FI 2027)"Requirement of the applicants (at the time of the application):Meet one of the following 3 requirements: Having completed the Bachelor within the European higher education area, or Having...</summary>
+  </entry>
   <entry>
     <title>PhD position AI-driven RAN management schemes for resilient &amp; sustainable 6G · Universiteit Twente (NL)</title>
     <link href="https://euraxess.ec.europa.eu/jobs/483709" rel="alternate" />

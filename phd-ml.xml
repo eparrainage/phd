@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Machine learning</title>
   <id>urn:uuid:cc4b423c-96d2-52d2-8b55-db33093552e9</id>
-  <updated>2026-11-26T00:00:00Z</updated>
+  <updated>2026-11-29T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>Doctoral Researcher (Software Engineering, DataOps and MLOps) · Tampere University (FI)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483793" rel="alternate" />
+    <id>urn:uuid:8fe03572-3587-5ea9-af7c-f1a0414dd36d</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="ml" label="Machine learning" />
+    <summary>Tampere University · Finland, FI · Deadline: 2027-01-18 · Topics: Machine learning
+
+Tampere University is a unique, boldly future‑oriented and evolving community, and one of Finland’s most multidisciplinary universities. At Tampere University, technology, health and society come together in a distinctive way. Our research groups and projects carry out interdisciplinary and cross...</summary>
+  </entry>
+  <entry>
+    <title>PhD in Audio Machine Learning for Low-Tech Hardware (Bioacoustic Permacomputing) · Universiteit Leiden (NL)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/483399" rel="alternate" />
+    <id>urn:uuid:32815e50-31b2-54f4-bfd7-f0c0b6eab8da</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="ml" label="Machine learning" />
+    <summary>Universiteit Leiden · Netherlands, NL · Deadline: 2026-12-18 · Topics: Machine learning
+
+We are looking for a PhD candidate to study at the intersection of machine learning*, the sounds of wildlife (“bioacoustics”), and low-tech hardware.Deep learning for audio can achieve useful things, such as identifying birds and other animals from their sounds. While biodiversity monitoring is...</summary>
+  </entry>
   <entry>
     <title>PhD Position: Machine Learning and Bayesian Inference for Fracture Network Models ·  (CZ)</title>
     <link href="https://euraxess.ec.europa.eu/jobs/phd-position-machine-learning-and-bayesian-inference-fracture-network-models" rel="alternate" />
