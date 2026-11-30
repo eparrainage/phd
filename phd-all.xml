@@ -2,10 +2,37 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: engineering, AI and computing</title>
   <id>urn:uuid:c13c8e4e-87af-5e7a-8dea-e68d91580eaa</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD scholarship in T Cell Immunoinformatics - DTU Health Tech · Technical University of Denmark (DTU) (DK)</title>
+    <link href="https://www.nature.com/naturecareers/job/12867322/phd-scholarship-in-t-cell-immunoinformatics-dtu-health-tech/" rel="alternate" />
+    <id>urn:uuid:f3284b33-589c-55c5-baf1-7c9512783e9e</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-30T00:00:00Z</published>
+    <category term="ml" label="Machine learning" />
+    <summary>Technical University of Denmark (DTU) · Copenhagen, Hovedstaden, DK · Deadline: not stated · Topics: Machine learning
+
+Competitive: The Section of Bioinformatics, DTU Health Tech is world leading within Immunoinformatics and Machine-Learning. Currently, we are seeking a highly talented and motivated PhD student within the field of machine learning model development for MHC antigen...</summary>
+  </entry>
+  <entry>
+    <title>PhD Position F/M AI Agents and Privacy — Planning and Decision-Making with a Minimum of Personal Data · Inria (PETSCRAFT) (FR)</title>
+    <link href="https://jobs.inria.fr/public/classic/en/offres/2026-10766" rel="alternate" />
+    <id>urn:uuid:1c9672d5-10e1-59ed-ab9a-2135e6f77e49</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Inria (PETSCRAFT) · Palaiseau, FR · Deadline: 2027-02-28 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Position F/M SynthUS: differentiable domain randomisation for robust ultrasound foundation models · Inria (EPIONE) (FR)</title>
+    <link href="https://jobs.inria.fr/public/classic/en/offres/2026-10755" rel="alternate" />
+    <id>urn:uuid:fe3ac7ed-1b13-5f4e-b516-84d91ed8e372</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Inria (EPIONE) · Sophia Antipolis, FR · Deadline: 2026-12-30 · Topics: Artificial intelligence</summary>
+  </entry>
   <entry>
     <title>No. 1 ACN Scholarship – Additional Position for the 42nd Cycle Ph.D. in Emerging Digital Technologies:Zero-Trust Virtualization Architectures for Mitigating Hardware-Induced Side-Channel Attacks · ACN/Scuola Superiore Sant'Anna (IT)</title>
     <link href="https://euraxess.ec.europa.eu/jobs/483831" rel="alternate" />

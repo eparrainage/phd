@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Machine learning</title>
   <id>urn:uuid:cc4b423c-96d2-52d2-8b55-db33093552e9</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD scholarship in T Cell Immunoinformatics - DTU Health Tech · Technical University of Denmark (DTU) (DK)</title>
+    <link href="https://www.nature.com/naturecareers/job/12867322/phd-scholarship-in-t-cell-immunoinformatics-dtu-health-tech/" rel="alternate" />
+    <id>urn:uuid:f3284b33-589c-55c5-baf1-7c9512783e9e</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-30T00:00:00Z</published>
+    <category term="ml" label="Machine learning" />
+    <summary>Technical University of Denmark (DTU) · Copenhagen, Hovedstaden, DK · Deadline: not stated · Topics: Machine learning
+
+Competitive: The Section of Bioinformatics, DTU Health Tech is world leading within Immunoinformatics and Machine-Learning. Currently, we are seeking a highly talented and motivated PhD student within the field of machine learning model development for MHC antigen...</summary>
+  </entry>
   <entry>
     <title>Doctoral Researcher (Software Engineering, DataOps and MLOps) · Tampere University (FI)</title>
     <link href="https://euraxess.ec.europa.eu/jobs/483793" rel="alternate" />

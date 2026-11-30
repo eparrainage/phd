@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Artificial intelligence</title>
   <id>urn:uuid:0ba549f2-5dbb-5864-8d41-d2c85a37fc69</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Position F/M AI Agents and Privacy — Planning and Decision-Making with a Minimum of Personal Data · Inria (PETSCRAFT) (FR)</title>
+    <link href="https://jobs.inria.fr/public/classic/en/offres/2026-10766" rel="alternate" />
+    <id>urn:uuid:1c9672d5-10e1-59ed-ab9a-2135e6f77e49</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Inria (PETSCRAFT) · Palaiseau, FR · Deadline: 2027-02-28 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Position F/M SynthUS: differentiable domain randomisation for robust ultrasound foundation models · Inria (EPIONE) (FR)</title>
+    <link href="https://jobs.inria.fr/public/classic/en/offres/2026-10755" rel="alternate" />
+    <id>urn:uuid:fe3ac7ed-1b13-5f4e-b516-84d91ed8e372</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Inria (EPIONE) · Sophia Antipolis, FR · Deadline: 2026-12-30 · Topics: Artificial intelligence</summary>
+  </entry>
   <entry>
     <title>PhD Candidate in Reliability Science for AI-Enabled Systems · Department of Mechanical and Industrial Engineering (NO)</title>
     <link href="https://euraxess.ec.europa.eu/jobs/483568" rel="alternate" />
