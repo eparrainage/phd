@@ -2,56 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Cybersecurity</title>
   <id>urn:uuid:803fbc15-b75f-5c09-a22f-fae08834b530</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
   <entry>
-    <title>No. 1 ACN Scholarship – Additional Position for the 42nd Cycle Ph.D. in Emerging Digital Technologies:Zero-Trust Virtualization Architectures for Mitigating Hardware-Induced Side-Channel Attacks · ACN/Scuola Superiore Sant'Anna (IT)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483831" rel="alternate" />
-    <id>urn:uuid:b629a7e7-edae-53f9-b8ea-d4ddd83f496a</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="cybersecurity" label="Cybersecurity" />
-    <category term="cloud" label="Cloud computing" />
-    <summary>ACN/Scuola Superiore Sant'Anna · Italy, IT · Deadline: 2027-01-22 · Topics: Cybersecurity, Cloud computing
-
-Cybersecurity Research and Innovation Topics: 1 Hardware-Induced Vulnerabilities and Attacks 2 Hardware-Based Approaches to Cybersecurity 3 Security of Emerging Virtualization Approaches 4 Approaches to IoT Systems Security</summary>
-  </entry>
-  <entry>
-    <title>MSCA Doctoral Student in Automatic Control with a Focus on Secure Control Systems under Uncertainty · Uppsala universitet (SE)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483384" rel="alternate" />
-    <id>urn:uuid:4e0bb5e0-0800-5868-a345-a74948e7f954</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="cybersecurity" label="Cybersecurity" />
-    <summary>Uppsala universitet · Sweden, SE · Deadline: 2026-12-16 · Topics: Cybersecurity
-
-Are you interested in working on control theory applied to cybersecurity, supported by competent, friendly colleagues in an international environment? Are you looking for an employer that invests in sustainable employeeship and offers safe, favourable working conditions? We welcome you to apply for...</summary>
-  </entry>
-  <entry>
     <title>PhD Position F/M Synthetic Network Traffic Generation for Intrusion Detection Evaluation · Inria (PIRAT) (FR)</title>
     <link href="https://jobs.inria.fr/public/classic/en/offres/2026-10752" rel="alternate" />
     <id>urn:uuid:e7f1e35a-f6fb-5961-89c0-3b85a5462a9e</id>
-    <updated>2026-11-26T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="cybersecurity" label="Cybersecurity" />
     <summary>Inria (PIRAT) · Rennes, FR · Deadline: 2027-01-26 · Topics: Cybersecurity</summary>
-  </entry>
-  <entry>
-    <title>Marie Skłodowska-Curie Doctoral Network Researcher ENG04111 · Imperial College London (GB)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/481323" rel="alternate" />
-    <id>urn:uuid:a6798eb4-ab27-5d6a-9137-d3b3bf64a7ca</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <category term="ai" label="Artificial intelligence" />
-    <category term="cybersecurity" label="Cybersecurity" />
-    <summary>Imperial College London · United Kingdom, GB · Deadline: 2027-01-03 · Topics: Electrical engineering, Artificial intelligence, Cybersecurity
-
-About the roleApplicants are invited to apply for one Marie Skłodowska-Curie Doctoral Network Researcher position funded by Horizon Europe Marie Currie Doctoral Network grant of the Commission of European Council to develop novel AI/ML method for optimal data-driven vulnerability mapping for power...</summary>
   </entry>
   <entry>
     <title>PhD Position F/M PhD Position F/M: How does Reasoning with LLM Help Repair Vulnerabilities in Repo-level Software Projects? · Inria (PIRAT) (FR)</title>
     <link href="https://jobs.inria.fr/public/classic/en/offres/2026-10614" rel="alternate" />
     <id>urn:uuid:c0e1644c-2350-533f-9777-483f5e339f35</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="ai" label="Artificial intelligence" />
     <category term="cybersecurity" label="Cybersecurity" />
     <summary>Inria (PIRAT) · Rennes, FR · Deadline: 2026-12-15 · Topics: Artificial intelligence, Cybersecurity</summary>

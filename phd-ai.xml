@@ -7,6 +7,185 @@
     <name>PhD finder</name>
   </author>
   <entry>
+    <title>PhD in Physical AI for Adaptive Robot Manipulation · Aarhus University (AU) (DK)</title>
+    <link href="https://www.nature.com/naturecareers/job/12866450/phd-in-physical-ai-for-adaptive-robot-manipulation/" rel="alternate" />
+    <id>urn:uuid:5d524e78-e5bc-538d-92f6-1da369256653</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-05T00:00:00Z</published>
+    <category term="robotics" label="Robotics" />
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Aarhus University (AU) · Aarhus, Midtjylland, DK · Deadline: not stated · Topics: Robotics, Artificial intelligence
+
+Competitive: The candidate will develop the machine-learning core of STORM</summary>
+  </entry>
+  <entry>
+    <title>PhD Position in Artificial Intelligence for Biomedicine · Medical University Innsbruck (AT)</title>
+    <link href="https://www.nature.com/naturecareers/job/12866425/phd-position-in-artificial-intelligence-for-biomedicine/" rel="alternate" />
+    <id>urn:uuid:418b2f39-ff53-581e-b3d8-4b9240ef7565</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-04T00:00:00Z</published>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Medical University Innsbruck · Innsbruck, AT · Deadline: not stated · Topics: Artificial intelligence
+
+EUR 39,649: Mapping the Origins of Chromosomal Instability in Cancer using AI</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Intelligent Control and AI for Sustainable Mobility · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTS652/phd-studentship-intelligent-control-and-ai-for-sustainable-mobility" rel="alternate" />
+    <id>urn:uuid:f2e8a85a-ed2a-5a9c-a20b-81ffadc8ae1a</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2026-12-11 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: CENTA 2027-B12 AI-Enabled Prediction of UK Pollen Season Magnitude for Next-Generation Forecasting · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTP800/phd-studentship-centa-2027-b12-ai-enabled-prediction-of-uk-pollen-season-magnitude-for-next-generation-forecasting" rel="alternate" />
+    <id>urn:uuid:c42b28ba-1eff-51ba-8de1-9f8af4a6b865</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-06 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: CENTA 2027-B07 Biodiversity Digital Twin: Leveraging Environmental DNA and Artificial Intelligence for Monitoring Biodiversity Loss · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTP793/phd-studentship-centa-2027-b07-biodiversity-digital-twin-leveraging-environmental-dna-and-artificial-intelligence-for-monitoring-biodiversity-loss" rel="alternate" />
+    <id>urn:uuid:12027b5e-f913-5de3-b8d2-3b88c3d2a419</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-06 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: 3.5 Year PhD Studentship in Artificial Intelligence for Eliciting Patient Histories · UCL (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTO349/phd-studentship-35-year-phd-studentship-in-artificial-intelligence-for-eliciting-patient-histories" rel="alternate" />
+    <id>urn:uuid:85616460-f1a4-587f-804f-16653f8af32c</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>UCL · London, GB · Deadline: 2026-12-21 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: AI-Driven Fault Diagnosis for Wind Turbine Generators · University of East Anglia (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTN740/phd-studentship-ai-driven-fault-diagnosis-for-wind-turbine-generators" rel="alternate" />
+    <id>urn:uuid:0e74b57a-10fb-599a-a4a9-8551a3fccd01</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of East Anglia · Norwich, GB · Deadline: 2026-11-30 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>UKRI Funded PhD in Safe Artificial Intelligence · University of York (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTN265/ukri-funded-phd-in-safe-artificial-intelligence" rel="alternate" />
+    <id>urn:uuid:644fe776-2477-59b9-a3b5-74f58b0cdc78</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of York · York, GB · Deadline: 2027-01-11 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: AI-Driven Condition Monitoring System for Offshore Wind Generators · University of East Anglia (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTM858/phd-studentship-ai-driven-condition-monitoring-system-for-offshore-wind-generators" rel="alternate" />
+    <id>urn:uuid:3797a0c8-4ab9-5109-af91-33ff7d2b8e5e</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of East Anglia · Norwich, GB · Deadline: 2027-02-24 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Reliable and Generalisable Knowledge Editing in Large Language Models · University of East Anglia (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTM818/phd-studentship-reliable-and-generalisable-knowledge-editing-in-large-language-models" rel="alternate" />
+    <id>urn:uuid:0848fd1a-82dc-547c-8238-c99f6c5dec64</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of East Anglia · Norwich, GB · Deadline: 2027-02-24 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Operationalising Artificial Intelligence in Elite Sport Organisations: Readiness, Governance and Integration Pathways · Manchester Metropolitan University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTL952/phd-studentship-operationalising-artificial-intelligence-in-elite-sport-organisations-readiness-governance-and-integration-pathways" rel="alternate" />
+    <id>urn:uuid:171f7e52-7963-55a0-a3f7-e601287ae3be</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Manchester Metropolitan University · Manchester, GB · Deadline: 2027-02-02 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: AI-Enabled Smart Spectroscopy Pixels: Revealing Microbial Responses to Antibiotics · University of Exeter (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTL171/phd-studentship-ai-enabled-smart-spectroscopy-pixels-revealing-microbial-responses-to-antibiotics" rel="alternate" />
+    <id>urn:uuid:ec763482-7dbd-5cdb-9452-996547d72523</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Digital Movement Biomarkers of Mood and Fatigue in Older Adults: Using Computer Vision, Artificial Intelligence and Functional Movement Analysis to Detect Anxiety, Depression and Fatigue in People With and Without Multiple longterm conditions · University of Exeter (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTL118/phd-studentship-digital-movement-biomarkers-of-mood-and-fatigue-in-older-adults-using-computer-vision-artificial-intelligence-and-functional-movement-analysis-to-detect-anxiety-depression-and-fatigue-in-people-with-and-without-multiple-longterm-conditions" rel="alternate" />
+    <id>urn:uuid:61ef37c2-e1ea-52c7-8143-5e34fc7cfcc4</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Improving Artificial Intelligence through Neuroscience · University of Exeter (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTL061/phd-studentship-improving-artificial-intelligence-through-neuroscience" rel="alternate" />
+    <id>urn:uuid:8fbec859-4f5f-59d9-ba04-7faa7388231d</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Physics-Informed AI and Experimental Modelling of Ocean Mixing: From Fracture Zones to Ocean Ventilation · University of Exeter (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTL053/phd-studentship-physics-informed-ai-and-experimental-modelling-of-ocean-mixing-from-fracture-zones-to-ocean-ventilation" rel="alternate" />
+    <id>urn:uuid:20fd7365-83d5-58d9-9237-a5c27777d9d7</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Beyond Pilots: De-Risking the Scale-Up of Artificial Intelligence in Digitally Enabled Circular Supply Chains · University of Exeter (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTK939/phd-studentship-beyond-pilots-de-risking-the-scale-up-of-artificial-intelligence-in-digitally-enabled-circular-supply-chains" rel="alternate" />
+    <id>urn:uuid:ed1a7d20-b9cf-5a92-a854-4c817b1624ff</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Sovereign Agentic AI: Distilling Small Language Model Agents for Local Deployment · University of Exeter (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTK885/phd-studentship-sovereign-agentic-ai-distilling-small-language-model-agents-for-local-deployment" rel="alternate" />
+    <id>urn:uuid:e02b4ddc-67e5-57a9-bce7-a68b43043ab1</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: High-Efficiency Power Electronics for AI Data Centres and Net-Zero Grids · University of Warwick (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTJ858/phd-studentship-high-efficiency-power-electronics-for-ai-data-centres-and-net-zero-grids" rel="alternate" />
+    <id>urn:uuid:6b1c6aaf-d17f-5888-9e95-0667e7e9161a</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <category term="ai" label="Artificial intelligence" />
+    <category term="cloud" label="Cloud computing" />
+    <summary>University of Warwick · Coventry, University of Warwick, Warwick, GB · Deadline: 2026-12-01 · Topics: Electrical engineering, Artificial intelligence, Cloud computing</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Research Studentship in Control Engineering- Sustainable and Circular AI Systems · University of Oxford (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTJ125/phd-studentship-research-studentship-in-control-engineering-sustainable-and-circular-ai-systems" rel="alternate" />
+    <id>urn:uuid:51e15cc7-6405-56a0-9103-4c3d3bbda500</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Oxford · Oxford, GB · Deadline: 2026-12-02 · Topics: Electrical engineering, Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>Efficient Physical AI for Real-World Robotics – Funded PhD Studentship · Durham University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTI242/efficient-physical-ai-for-real-world-robotics-funded-phd-studentship" rel="alternate" />
+    <id>urn:uuid:f36b7c66-46ea-5b9c-a420-513e37b15233</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="robotics" label="Robotics" />
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Durham University · Durham, GB · Deadline: 2027-01-19 · Topics: Robotics, Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: AI Optimisation of Green Roofs and Facades for Low-Carbon, Heat-Resilient Buildings · University of West London (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTH043/phd-studentship-ai-optimisation-of-green-roofs-and-facades-for-low-carbon-heat-resilient-buildings" rel="alternate" />
+    <id>urn:uuid:2ce336b0-5aa9-5c5a-9d74-b72655d68deb</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of West London · London, GB · Deadline: 2027-01-25 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
     <title>PhD Position F/M AI Agents and Privacy — Planning and Decision-Making with a Minimum of Personal Data · Inria (PETSCRAFT) (FR)</title>
     <link href="https://jobs.inria.fr/public/classic/en/offres/2026-10766" rel="alternate" />
     <id>urn:uuid:1c9672d5-10e1-59ed-ab9a-2135e6f77e49</id>
@@ -23,406 +202,21 @@
     <summary>Inria (EPIONE) · Sophia Antipolis, FR · Deadline: 2026-12-30 · Topics: Artificial intelligence</summary>
   </entry>
   <entry>
-    <title>PhD Candidate in Reliability Science for AI-Enabled Systems · Department of Mechanical and Industrial Engineering (NO)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483568" rel="alternate" />
-    <id>urn:uuid:eedeb39f-e8d2-5de1-9a14-5f6e315c01a9</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Department of Mechanical and Industrial Engineering · Norway, NO · Deadline: 2027-01-10 · Topics: Artificial intelligence
-
-This is NTNUNTNU is a broad-based university with a technical-scientific profile and a focus in professional education. The university is located in three cities with headquarters in Trondheim.At NTNU, 8,6000 employees and 44,000 students work to create knowledge for a better world.You will find...</summary>
-  </entry>
-  <entry>
-    <title>PhD researcher on AI-assisted reverse engineering of integrated circuits (1 FTE) · Tilburg University (NL)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483388" rel="alternate" />
-    <id>urn:uuid:9079652d-e70d-5d20-af88-be2bfd170baa</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Tilburg University · Netherlands, NL · Deadline: 2027-01-31 · Topics: Electrical engineering, Artificial intelligence
-
-The Cognitive Science &amp; Artificial Intelligence Research Center at Tilburg University hosts the Secure Hardware Intelligence Extraction and Logic Deconstruction (SHIELD) research project, a scientific initiative focused on AI-assisted reverse engineering of integrated circuits for hardware assurance...</summary>
-  </entry>
-  <entry>
-    <title>PhD grant in Computer Vision · Institut de Robòtica i Informàtica Industrial (CSIC-UPC) (ES)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483362" rel="alternate" />
-    <id>urn:uuid:495690c0-a80c-5885-b830-c7bcd1a144c9</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Institut de Robòtica i Informàtica Industrial (CSIC-UPC) · Spain, ES · Deadline: 2026-12-10 · Topics: Artificial intelligence
-
-Official name: "Ajuts Joan Oró per a la contractació de personal investigador predoctoral en formació (FI 2027)"Requirement of the applicants (at the time of the application):Meet one of the following 3 requirements: Having completed the Bachelor within the European higher education area, or Having...</summary>
-  </entry>
-  <entry>
-    <title>PhD position AI-driven RAN management schemes for resilient &amp; sustainable 6G · Universiteit Twente (NL)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483709" rel="alternate" />
-    <id>urn:uuid:733911b3-bb37-5471-8b00-1928da4c83ca</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Universiteit Twente · Netherlands, NL · Deadline: 2026-12-31 · Topics: Electrical engineering, Artificial intelligence
-
-6G mobile networks are expected to support not only connectivity but also computing and sensing. This raises the question of how network infrastructure should be designed and operated to deliver all three functionalities, while placing resilience and sustainability at its core. The challenge is...</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Intelligent Control and AI for Sustainable Mobility · University of Birmingham (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTS652/phd-studentship-intelligent-control-and-ai-for-sustainable-mobility" rel="alternate" />
-    <id>urn:uuid:f2e8a85a-ed2a-5a9c-a20b-81ffadc8ae1a</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Birmingham · Birmingham, GB · Deadline: 2026-12-11 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>Marie Skłodowska-Curie Doctoral Network Researcher ENG04111 · Imperial College London (GB)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/481323" rel="alternate" />
-    <id>urn:uuid:a6798eb4-ab27-5d6a-9137-d3b3bf64a7ca</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <category term="ai" label="Artificial intelligence" />
-    <category term="cybersecurity" label="Cybersecurity" />
-    <summary>Imperial College London · United Kingdom, GB · Deadline: 2027-01-03 · Topics: Electrical engineering, Artificial intelligence, Cybersecurity
-
-About the roleApplicants are invited to apply for one Marie Skłodowska-Curie Doctoral Network Researcher position funded by Horizon Europe Marie Currie Doctoral Network grant of the Commission of European Council to develop novel AI/ML method for optimal data-driven vulnerability mapping for power...</summary>
-  </entry>
-  <entry>
-    <title>PhD opportunity in Montréal — Human-Guided Evaluation of Generative AI Systems · Mila - Quebec AI Institute (FR)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/477205" rel="alternate" />
-    <id>urn:uuid:1f6d4640-e178-52b6-aab6-e819046f7d14</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Mila - Quebec AI Institute · France, FR · Deadline: 2026-12-02 · Topics: Artificial intelligence
-
-📣 PhD opportunity in Montréal — Human-Guided Evaluation of Generative AI SystemsHow can we evaluate AI systems in realistic situations—and decide which tests or expert judgments will provide the most valuable evidence about their risks?Together with Jackie Cheung, I am seeking a PhD candidate within...</summary>
-  </entry>
-  <entry>
-    <title>PhD Student in Robotics and Artificial Intelligence · Luleå tekniska univeristet (SE)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/480464" rel="alternate" />
-    <id>urn:uuid:c140c12e-65cc-57de-bd3a-59936c004184</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <category term="robotics" label="Robotics" />
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Luleå tekniska univeristet · Sweden, SE · Deadline: 2026-12-07 · Topics: Robotics, Artificial intelligence
-
-Are you ready to take the next step in your academic journey? As a doctoral student with us, you will work closely with leading researchers in a strong, international research environment, with access to advanced laboratory equipment and solid funding opportunities. You will be offered secure...</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: CENTA 2027-B12 AI-Enabled Prediction of UK Pollen Season Magnitude for Next-Generation Forecasting · University of Birmingham (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTP800/phd-studentship-centa-2027-b12-ai-enabled-prediction-of-uk-pollen-season-magnitude-for-next-generation-forecasting" rel="alternate" />
-    <id>urn:uuid:c42b28ba-1eff-51ba-8de1-9f8af4a6b865</id>
-    <updated>2026-11-11T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-06 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: CENTA 2027-B07 Biodiversity Digital Twin: Leveraging Environmental DNA and Artificial Intelligence for Monitoring Biodiversity Loss · University of Birmingham (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTP793/phd-studentship-centa-2027-b07-biodiversity-digital-twin-leveraging-environmental-dna-and-artificial-intelligence-for-monitoring-biodiversity-loss" rel="alternate" />
-    <id>urn:uuid:12027b5e-f913-5de3-b8d2-3b88c3d2a419</id>
-    <updated>2026-11-11T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-06 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: 3.5 Year PhD Studentship in Artificial Intelligence for Eliciting Patient Histories · UCL (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTO349/phd-studentship-35-year-phd-studentship-in-artificial-intelligence-for-eliciting-patient-histories" rel="alternate" />
-    <id>urn:uuid:85616460-f1a4-587f-804f-16653f8af32c</id>
-    <updated>2026-11-10T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>UCL · London, GB · Deadline: 2026-12-21 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Studying the Langlands program via formalisation and AI · University of East Anglia (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTP041/phd-studentship-studying-the-langlands-program-via-formalisation-and-ai" rel="alternate" />
-    <id>urn:uuid:01743336-e97e-5216-aed0-d8a31a243da6</id>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of East Anglia · Norwich, GB · Deadline: 2027-02-24 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD position: Explainable, across-instance learning (MSCA Doctoral Network) · VUB Artificial Intelligence Lab (BE)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/478980" rel="alternate" />
-    <id>urn:uuid:ae0c6795-2eca-5f6b-ba1e-e090c07fce11</id>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>VUB Artificial Intelligence Lab · Belgium, BE · Deadline: 2026-11-30 · Topics: Artificial intelligence
-
-The Artificial Intelligence Lab in the Department of Computer Science at Vrije Universiteit Brussel (VUB) is looking for a motivated PhD researcher in Computer Science. You will join Confident Data-Driven Decision Support (CoRDS), a new Doctoral Network funded by the European Union under the Marie...</summary>
-  </entry>
-  <entry>
-    <title>PhD on worker-augmenting technology implementation · TU/e (NL)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/478773" rel="alternate" />
-    <id>urn:uuid:a51123ab-c8ff-530f-a86d-27f8a8e0a82b</id>
-    <updated>2026-11-08T00:00:00Z</updated>
-    <category term="robotics" label="Robotics" />
-    <category term="ai" label="Artificial intelligence" />
-    <summary>TU/e · Netherlands, NL · Deadline: 2026-12-07 · Topics: Robotics, Artificial intelligence
-
-Are you eager to study how workers can shape the AI and robotic systems they use, so that technology helps them to improve their quality of working life and their performance? We are looking for a PhD candidate to become part of a multidisciplinary research programme on digital technology and work...</summary>
-  </entry>
-  <entry>
     <title>PhD Position F/M PhD Position Computer Vision / Deep Learning: Video Generation · Inria (STARS) (FR)</title>
     <link href="https://jobs.inria.fr/public/classic/en/offres/2026-10684" rel="alternate" />
     <id>urn:uuid:7f38fb82-73ab-55c3-a393-89489dce36c3</id>
-    <updated>2026-11-06T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="ai" label="Artificial intelligence" />
     <category term="ml" label="Machine learning" />
     <summary>Inria (STARS) · Sophia Antipolis, FR · Deadline: 2026-12-06 · Topics: Artificial intelligence, Machine learning</summary>
   </entry>
   <entry>
-    <title>PhD in Physical AI for Adaptive Robot Manipulation · Aarhus University (AU) (DK)</title>
-    <link href="https://www.nature.com/naturecareers/job/12866450/phd-in-physical-ai-for-adaptive-robot-manipulation/" rel="alternate" />
-    <id>urn:uuid:5d524e78-e5bc-538d-92f6-1da369256653</id>
-    <updated>2026-11-05T00:00:00Z</updated>
-    <published>2026-11-05T00:00:00Z</published>
-    <category term="robotics" label="Robotics" />
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Aarhus University (AU) · Aarhus, Midtjylland, DK · Deadline: not stated · Topics: Robotics, Artificial intelligence
-
-Competitive: The candidate will develop the machine-learning core of STORM</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: AI-Driven fault diagnosis for wind turbine generators · University of East Anglia (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTN740/phd-studentship-ai-driven-fault-diagnosis-for-wind-turbine-generators" rel="alternate" />
-    <id>urn:uuid:0e74b57a-10fb-599a-a4a9-8551a3fccd01</id>
-    <updated>2026-11-05T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of East Anglia · Norwich, GB · Deadline: 2026-11-30 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>UKRI Funded PhD in Safe Artificial Intelligence · University of York (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTN265/ukri-funded-phd-in-safe-artificial-intelligence" rel="alternate" />
-    <id>urn:uuid:644fe776-2477-59b9-a3b5-74f58b0cdc78</id>
-    <updated>2026-11-05T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of York · York, GB · Deadline: 2027-01-11 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Position in Artificial Intelligence for Biomedicine · Medical University Innsbruck (AT)</title>
-    <link href="https://www.nature.com/naturecareers/job/12866425/phd-position-in-artificial-intelligence-for-biomedicine/" rel="alternate" />
-    <id>urn:uuid:418b2f39-ff53-581e-b3d8-4b9240ef7565</id>
-    <updated>2026-11-04T00:00:00Z</updated>
-    <published>2026-11-04T00:00:00Z</published>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Medical University Innsbruck · Innsbruck, AT · Deadline: not stated · Topics: Artificial intelligence
-
-EUR 39,649: Mapping the Origins of Chromosomal Instability in Cancer using AI</summary>
-  </entry>
-  <entry>
-    <title>Ph.D. student position in Software Engineering (Specification- and test-based oversight of AI coding agents) · Blekinge Institute of Technology (SE)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/477785" rel="alternate" />
-    <id>urn:uuid:bbc06947-bfd9-5c27-9173-de343e95c083</id>
-    <updated>2026-11-04T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Blekinge Institute of Technology · Sweden, SE · Deadline: 2026-12-15 · Topics: Artificial intelligence
-
-You will conduct research on the role of software testing in providing guardrails for AI coding agents. These agents generate and modify code with increasing autonomy. A key challenge is to ground the guardrails in requirements and stakeholder intent, which are clarified and communicated through...</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: AI-Driven Condition Monitoring System for Offshore Wind Generators · University of East Anglia (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTM858/phd-studentship-ai-driven-condition-monitoring-system-for-offshore-wind-generators" rel="alternate" />
-    <id>urn:uuid:3797a0c8-4ab9-5109-af91-33ff7d2b8e5e</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of East Anglia · Norwich, GB · Deadline: 2027-02-24 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Reliable and Generalisable Knowledge Editing in Large Language Models · University of East Anglia (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTM818/phd-studentship-reliable-and-generalisable-knowledge-editing-in-large-language-models" rel="alternate" />
-    <id>urn:uuid:0848fd1a-82dc-547c-8238-c99f6c5dec64</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of East Anglia · Norwich, GB · Deadline: 2027-02-24 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Operationalising Artificial Intelligence in Elite Sport Organisations: Readiness, Governance and Integration Pathways · Manchester Metropolitan University (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTL952/phd-studentship-operationalising-artificial-intelligence-in-elite-sport-organisations-readiness-governance-and-integration-pathways" rel="alternate" />
-    <id>urn:uuid:171f7e52-7963-55a0-a3f7-e601287ae3be</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Manchester Metropolitan University · Manchester, GB · Deadline: 2027-02-02 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Position in Physical AI: Adaptive Foundation Models for Robotics · Aarhus University (AU) (DK)</title>
-    <link href="https://www.nature.com/naturecareers/job/12864918/phd-position-in-physical-ai-adaptive-foundation-models-for-robotics/" rel="alternate" />
-    <id>urn:uuid:687950d1-47ef-529b-ac71-39a9b9c52aad</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <published>2026-09-22T00:00:00Z</published>
-    <category term="robotics" label="Robotics" />
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Aarhus University (AU) · Aarhus, Midtjylland, DK · Deadline: not stated · Topics: Robotics, Artificial intelligence
-
-Competitive: The project connects multimodal perception, reasoning and action with predictive learning and edge intelligence.</summary>
-  </entry>
-  <entry>
-    <title>The AITHYRA International PhD Program Call in AI for Biomedicine (all genders) · AITHYRA GmbH - Research Institute for Biomedical Artificial Intelligence of the Austrian Academy of Sciences (AT)</title>
-    <link href="https://www.nature.com/naturecareers/job/12864324/the-aithyra-international-phd-program-call-in-ai-for-biomedicine-all-genders-/" rel="alternate" />
-    <id>urn:uuid:ced6b966-9470-577b-a371-b2107f4c7d69</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <published>2026-09-06T00:00:00Z</published>
-    <category term="ai" label="Artificial intelligence" />
-    <category term="ml" label="Machine learning" />
-    <summary>AITHYRA GmbH - Research Institute for Biomedical Artificial Intelligence of the Austrian Academy of Sciences · Vienna (Landbezirke), AT · Deadline: not stated · Topics: Artificial intelligence, Machine learning
-
-Minimum gross monthly salary of EUR 2.832,10 paid 14 times a year: Join AITHYRA in Vienna for a fully funded PhD position at the intersection of machine learning, experimental biology, chemistry, and medicine.</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: AI-Enabled Smart Spectroscopy Pixels: Revealing Microbial Responses to Antibiotics · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTL171/phd-studentship-ai-enabled-smart-spectroscopy-pixels-revealing-microbial-responses-to-antibiotics" rel="alternate" />
-    <id>urn:uuid:ec763482-7dbd-5cdb-9452-996547d72523</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Digital Movement Biomarkers of Mood and Fatigue in Older Adults: Using Computer Vision, Artificial Intelligence and Functional Movement Analysis to Detect Anxiety, Depression and Fatigue in People With and Without Multiple longterm conditions · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTL118/phd-studentship-digital-movement-biomarkers-of-mood-and-fatigue-in-older-adults-using-computer-vision-artificial-intelligence-and-functional-movement-analysis-to-detect-anxiety-depression-and-fatigue-in-people-with-and-without-multiple-longterm-conditions" rel="alternate" />
-    <id>urn:uuid:61ef37c2-e1ea-52c7-8143-5e34fc7cfcc4</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: AI and Image Processing for Diabetic Retinopathy (DR) Smart Cameras · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTL063/phd-studentship-ai-and-image-processing-for-diabetic-retinopathy-dr-smart-cameras" rel="alternate" />
-    <id>urn:uuid:7cdf374e-40d0-565b-b9b5-421bf8944fcd</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Improving Artificial Intelligence through Neuroscience · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTL061/phd-studentship-improving-artificial-intelligence-through-neuroscience" rel="alternate" />
-    <id>urn:uuid:8fbec859-4f5f-59d9-ba04-7faa7388231d</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Physics-Informed AI and Experimental Modelling of Ocean Mixing: From Fracture Zones to Ocean Ventilation · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTL053/phd-studentship-physics-informed-ai-and-experimental-modelling-of-ocean-mixing-from-fracture-zones-to-ocean-ventilation" rel="alternate" />
-    <id>urn:uuid:20fd7365-83d5-58d9-9237-a5c27777d9d7</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Beyond Pilots: De-Risking the Scale-Up of Artificial Intelligence in Digitally Enabled Circular Supply Chains · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTK939/phd-studentship-beyond-pilots-de-risking-the-scale-up-of-artificial-intelligence-in-digitally-enabled-circular-supply-chains" rel="alternate" />
-    <id>urn:uuid:ed1a7d20-b9cf-5a92-a854-4c817b1624ff</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Sovereign Agentic AI: Distilling Small Language Model Agents for Local Deployment · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTK885/phd-studentship-sovereign-agentic-ai-distilling-small-language-model-agents-for-local-deployment" rel="alternate" />
-    <id>urn:uuid:e02b4ddc-67e5-57a9-bce7-a68b43043ab1</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: High-Efficiency Power Electronics for AI Data Centres and Net-Zero Grids · University of Warwick (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTJ858/phd-studentship-high-efficiency-power-electronics-for-ai-data-centres-and-net-zero-grids" rel="alternate" />
-    <id>urn:uuid:6b1c6aaf-d17f-5888-9e95-0667e7e9161a</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <category term="ai" label="Artificial intelligence" />
-    <category term="cloud" label="Cloud computing" />
-    <summary>University of Warwick · Coventry, University of Warwick, Warwick, GB · Deadline: 2026-12-01 · Topics: Electrical engineering, Artificial intelligence, Cloud computing</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Listening to La Soufrière: Fibre Optics and AI for the Next Generation of Volcano Monitoring · University of East Anglia (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTJ487/phd-studentship-listening-to-la-soufrire-fibre-optics-and-ai-for-the-next-generation-of-volcano-monitoring" rel="alternate" />
-    <id>urn:uuid:a09df914-3429-5523-b71f-6891b7ef4d35</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of East Anglia · Norwich, GB · Deadline: 2026-12-16 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: From Spectra to Marine Litter: Multispectral Imaging and AI for Aerial Detection and Monitoring · University of East Anglia (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTJ323/phd-studentship-from-spectra-to-marine-litter-multispectral-imaging-and-ai-for-aerial-detection-and-monitoring" rel="alternate" />
-    <id>urn:uuid:1ee01e8a-e71d-5044-8a1e-ccadbacf841a</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of East Anglia · Norwich, GB · Deadline: 2026-12-16 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Research Studentship in Control Engineering- Sustainable and Circular AI Systems · University of Oxford (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTJ125/phd-studentship-research-studentship-in-control-engineering-sustainable-and-circular-ai-systems" rel="alternate" />
-    <id>urn:uuid:51e15cc7-6405-56a0-9103-4c3d3bbda500</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Oxford · Oxford, GB · Deadline: 2026-12-02 · Topics: Electrical engineering, Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>Efficient Physical AI for Real-World Robotics – Funded PhD Studentship · Durham University (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTI242/efficient-physical-ai-for-real-world-robotics-funded-phd-studentship" rel="alternate" />
-    <id>urn:uuid:f36b7c66-46ea-5b9c-a420-513e37b15233</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="robotics" label="Robotics" />
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Durham University · Durham, GB · Deadline: 2027-01-19 · Topics: Robotics, Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Physics-informed AI for the Thermodynamic Co-design of Emerging Cooling Technologies · University of Birmingham (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTI174/phd-studentship-physics-informed-ai-for-the-thermodynamic-co-design-of-emerging-cooling-technologies" rel="alternate" />
-    <id>urn:uuid:466becc2-96f5-5ad9-8c7a-ca985ecc90f0</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-19 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: AI Optimisation of Green Roofs and Facades for Low-Carbon, Heat-Resilient Buildings · University of West London (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTH043/phd-studentship-ai-optimisation-of-green-roofs-and-facades-for-low-carbon-heat-resilient-buildings" rel="alternate" />
-    <id>urn:uuid:2ce336b0-5aa9-5c5a-9d74-b72655d68deb</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of West London · London, GB · Deadline: 2027-01-25 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Smart Optical Design: AI Tools for the Next Generation of Cinematic Camera Lenses · University of Surrey (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTG720/phd-studentship-smart-optical-design-ai-tools-for-the-next-generation-of-cinematic-camera-lenses" rel="alternate" />
-    <id>urn:uuid:0eafb6a7-4260-5756-a812-19e43e2b36ca</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Surrey · Guildford, GB · Deadline: 2027-01-17 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: AI-Driven fault diagnosis for wind turbine generators · University of East Anglia (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DSM935/phd-studentship-ai-driven-fault-diagnosis-for-wind-turbine-generators" rel="alternate" />
-    <id>urn:uuid:c4af369d-d1e1-5d07-94b2-24f1704c4448</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of East Anglia · Norwich, GB · Deadline: 2026-11-30 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
     <title>PhD Position F/M PhD Position F/M: How does Reasoning with LLM Help Repair Vulnerabilities in Repo-level Software Projects? · Inria (PIRAT) (FR)</title>
     <link href="https://jobs.inria.fr/public/classic/en/offres/2026-10614" rel="alternate" />
     <id>urn:uuid:c0e1644c-2350-533f-9777-483f5e339f35</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="ai" label="Artificial intelligence" />
     <category term="cybersecurity" label="Cybersecurity" />
     <summary>Inria (PIRAT) · Rennes, FR · Deadline: 2026-12-15 · Topics: Artificial intelligence, Cybersecurity</summary>
-  </entry>
-  <entry>
-    <title>Doctoral Researcher in security enhancement and protection on LLM · University of Turku (FI)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/476489" rel="alternate" />
-    <id>urn:uuid:2be2f0df-adaf-5d7d-8637-ecc4d897f65c</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Turku · Finland, FI · Deadline: 2026-12-16 · Topics: Artificial intelligence
-
-The Department of Computing at the Faculty of Technology invites applications for a full-time Doctoral Researcher position. This role focuses on security enhancement and protection on LLM. The fixed-term position starts based on mutual agreement and ends on 30.9.2029.Job descriptionThis position is...</summary>
-  </entry>
-  <entry>
-    <title>PhD Position in AI for Software Reuse and Agentic Development · TU Delft (NL)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/476409" rel="alternate" />
-    <id>urn:uuid:8fc17f4f-3df3-5aa1-901c-d577661da23f</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>TU Delft · Netherlands, NL · Deadline: 2026-12-01 · Topics: Artificial intelligence
-
-How can AI agents build on existing software instead of reinventing it? Join this collaboration between TU Delft and ING to research more reliable agentic software development.Job descriptionSoftware intensive organizations rely on increasingly large and complex software ecosystems consisting of...</summary>
   </entry>
 </feed>

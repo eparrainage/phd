@@ -2,97 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Electrical engineering</title>
   <id>urn:uuid:f77c2582-b187-546d-b4bf-19071aa0493e</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
   <entry>
-    <title>Fully Funded Doctoral Researcher position in MSCA Doctoral Network INTELLASE · University of Turku (FI)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483799" rel="alternate" />
-    <id>urn:uuid:ea6511c8-7f79-5887-9e89-a13d0208293a</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>University of Turku · Finland, FI · Deadline: 2027-01-25 · Topics: Electrical engineering
-
-INTELLASE is an interdisciplinary European research and training network that will recruit 15 doctoral candidates to advance next-generation laser-based micro- and nanomanufacturing. The project focuses on laser-material interaction physics, photonics engineering, advanced sensing, physics-based...</summary>
-  </entry>
-  <entry>
-    <title>Doctoral student in Wideband Energy-Efficient FR3 Front-End Amplifiers for 6G · Chalmers University of Technology (SE)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483790" rel="alternate" />
-    <id>urn:uuid:5f631144-2ee2-5801-9c5a-896d48782dc0</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>Chalmers University of Technology · Sweden, SE · Deadline: 2027-01-10 · Topics: Electrical engineering
-
-Future 6G networks are expected to use the FR3 spectrum above 7 GHz, where radio front-ends must combine wide bandwidth, high linearity, frequency agility, and substantially improved energy efficiency. In this doctoral project, you will develop new gallium nitride (GaN) monolithic microwave...</summary>
-  </entry>
-  <entry>
-    <title>Doctoral student in high-performance circuit design · Chalmers University of Technology (SE)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483789" rel="alternate" />
-    <id>urn:uuid:4ac67026-a732-5484-a0ca-9c47b6b4f95c</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>Chalmers University of Technology · Sweden, SE · Deadline: 2027-01-10 · Topics: Electrical engineering
-
-Contribute to future wireless communication systems while pursuing your doctoral degree. You will develop high-speed CMOS circuits for electro-optical signal transmission in an international research project.Future 6G networks are expected to use the FR3 spectrum above 7 GHz, where radio front-ends...</summary>
-  </entry>
-  <entry>
-    <title>Doctoral student in Grid-Forming Converter Control for Distribution-Grid Applications · Chalmers University of Technology (SE)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483788" rel="alternate" />
-    <id>urn:uuid:0de2ea3c-335a-5cb4-b566-e65b5e93b6b7</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>Chalmers University of Technology · Sweden, SE · Deadline: 2026-12-31 · Topics: Electrical engineering
-
-Join us for an exciting and excellent Doctoral student journey to contribute to the future electric power systems! We are looking for a Doctoral student to join our team at the Division of Electric Power Engineering, Department of Electrical Engineering. Become part of our innovative group and...</summary>
-  </entry>
-  <entry>
-    <title>Doctoral student in Adaptive real-time operation of transmission and distribution systems · Chalmers University of Technology (SE)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483787" rel="alternate" />
-    <id>urn:uuid:9c848237-af4e-5fa2-a27d-bd40ac782197</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>Chalmers University of Technology · Sweden, SE · Deadline: 2026-12-31 · Topics: Electrical engineering
-
-Join us for an exciting and excellent Doctoral student journey to contribute to the future electric power systems! We are looking for a Doctoral student to join our team at the Division of Electric Power Engineering, Department of Electrical Engineering. Become part of our innovative group and...</summary>
-  </entry>
-  <entry>
-    <title>PhD researcher on AI-assisted reverse engineering of integrated circuits (1 FTE) · Tilburg University (NL)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483388" rel="alternate" />
-    <id>urn:uuid:9079652d-e70d-5d20-af88-be2bfd170baa</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Tilburg University · Netherlands, NL · Deadline: 2027-01-31 · Topics: Electrical engineering, Artificial intelligence
-
-The Cognitive Science &amp; Artificial Intelligence Research Center at Tilburg University hosts the Secure Hardware Intelligence Extraction and Logic Deconstruction (SHIELD) research project, a scientific initiative focused on AI-assisted reverse engineering of integrated circuits for hardware assurance...</summary>
-  </entry>
-  <entry>
-    <title>PhD offer: Transcranial Ultrasound Therapy by Artificial Materials · Institut Jean Lamour (FR)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/481589" rel="alternate" />
-    <id>urn:uuid:fbebc4dc-a04e-52fd-98d0-0432f762dae2</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>Institut Jean Lamour · France, FR · Deadline: 2028-01-30 · Topics: Electrical engineering
-
-PhD SubjectIn medical ultrasound, the use of acoustic waves for both imaging and therapy has become a rapidly advancing field, offering non-invasive and real-time access to internal biological structures. Conventional ultrasound is already widely established in clinical diagnostics for applications...</summary>
-  </entry>
-  <entry>
-    <title>PhD position AI-driven RAN management schemes for resilient &amp; sustainable 6G · Universiteit Twente (NL)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/483709" rel="alternate" />
-    <id>urn:uuid:733911b3-bb37-5471-8b00-1928da4c83ca</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <category term="ai" label="Artificial intelligence" />
-    <summary>Universiteit Twente · Netherlands, NL · Deadline: 2026-12-31 · Topics: Electrical engineering, Artificial intelligence
-
-6G mobile networks are expected to support not only connectivity but also computing and sensing. This raises the question of how network infrastructure should be designed and operated to deliver all three functionalities, while placing resilience and sustainability at its core. The challenge is...</summary>
-  </entry>
-  <entry>
     <title>PhD scholarship in Thermal Management of Electric Vehicle Batteries and Charging Systems ....... · Technical University of Denmark (DTU) (DK)</title>
     <link href="https://www.nature.com/naturecareers/job/12866893/phd-scholarship-in-thermal-management-of-electric-vehicle-batteries-and-charging-systems-/" rel="alternate" />
     <id>urn:uuid:0bfcab7e-fe62-59e8-83b4-475d387c8271</id>
-    <updated>2026-11-18T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <published>2026-11-18T00:00:00Z</published>
     <category term="electrical" label="Electrical engineering" />
     <summary>Technical University of Denmark (DTU) · Copenhagen, Hovedstaden, DK · Deadline: not stated · Topics: Electrical engineering
@@ -100,107 +18,10 @@ PhD SubjectIn medical ultrasound, the use of acoustic waves for both imaging and
 Competitive: If you are establishing your career as a scientist and are looking for the best possible foundation for fulfilling your ambitions, this is your opportunity.</summary>
   </entry>
   <entry>
-    <title>Marie Skłodowska-Curie Doctoral Network Researcher ENG04111 · Imperial College London (GB)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/481323" rel="alternate" />
-    <id>urn:uuid:a6798eb4-ab27-5d6a-9137-d3b3bf64a7ca</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <category term="ai" label="Artificial intelligence" />
-    <category term="cybersecurity" label="Cybersecurity" />
-    <summary>Imperial College London · United Kingdom, GB · Deadline: 2027-01-03 · Topics: Electrical engineering, Artificial intelligence, Cybersecurity
-
-About the roleApplicants are invited to apply for one Marie Skłodowska-Curie Doctoral Network Researcher position funded by Horizon Europe Marie Currie Doctoral Network grant of the Commission of European Council to develop novel AI/ML method for optimal data-driven vulnerability mapping for power...</summary>
-  </entry>
-  <entry>
-    <title>PhD Position in Large-Signal Modelling and Transient Stability Analysis of Wind Turbine Generators under Grid Fault Conditions · Aalborg Universitet (DK)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/480574" rel="alternate" />
-    <id>urn:uuid:d18f0414-f10a-54fa-8894-d71cce3520c4</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>Aalborg Universitet · Denmark, DK · Deadline: 2026-12-11 · Topics: Electrical engineering
-
-The WindConnect (wind farm control and integration in sector-coupled power systems https://cordis.europa.eu/project/id/101227683 ) consortium unites leading experts from academia and industry across Europe, leveraging expertise in wind energy, power systems, power electronics, control engineering...</summary>
-  </entry>
-  <entry>
-    <title>PhD researcher - Dynamic Safety Assurance for Autonomous Outdoor Operation · KU LEUVEN (BE)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/480572" rel="alternate" />
-    <id>urn:uuid:ca947d83-1d1f-5989-8594-e2f3050ba0fd</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <category term="robotics" label="Robotics" />
-    <category term="electrical" label="Electrical engineering" />
-    <summary>KU LEUVEN · Belgium, BE · Deadline: 2026-12-31 · Topics: Robotics, Electrical engineering
-
-Passionate about autonomous systems and safety engineering? Join the COSAIN project as a Junior Researcher and help shape next-generation runtime safety assurance for autonomous outdoor operations.</summary>
-  </entry>
-  <entry>
-    <title>Doctoral Researcher – Heterogeneous Integration for Power Electronics · AALTO UNIVERSITY (FI)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/480516" rel="alternate" />
-    <id>urn:uuid:22926c0f-05e6-5b3c-a83c-903d10d1f1eb</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>AALTO UNIVERSITY · Finland, FI · Deadline: 2026-12-14 · Topics: Electrical engineering
-
-Electronics Integration and Reliability (EILB) (Electronics Integration and Reliability | Aalto University) is a research group at Aalto University School of Electrical Engineering. We advance next‑generation electronics through innovative materials, device design, and bonding technologies. By...</summary>
-  </entry>
-  <entry>
-    <title>PhD Candidate in Intelligent Navigation and Risk Based Route Planning · Department of Engineering Cybernetics (NO)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/480258" rel="alternate" />
-    <id>urn:uuid:16ed5197-d923-5ac7-8889-c771512e3eca</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>Department of Engineering Cybernetics · Norway, NO · Deadline: 2026-12-01 · Topics: Electrical engineering
-
-This is NTNUNTNU is a broad-based university with a technical-scientific profile and a focus in professional education. The university is located in three cities with headquarters in Trondheim.At NTNU, 8,6000 employees and 44,000 students work to create knowledge for a better world.You will find...</summary>
-  </entry>
-  <entry>
-    <title>PhD position (M/F) – Data-driven nonlinear model order reduction of PEM fuel cell systems for real-time digital twins (ANR JCJC project H2-TWIN) · Laboratoire plasma et conversion d'énergie (FR)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/479131" rel="alternate" />
-    <id>urn:uuid:570ef129-00d5-51ee-997f-f624139cbd81</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>Laboratoire plasma et conversion d'énergie · France, FR · Deadline: 2026-11-30 · Topics: Electrical engineering
-
-LAPLACE (Laboratoire Plasma et Conversion d'Energie) is a joint research unit of CNRS, Toulouse INP and Université de Toulouse. With more than 300 people, it is the largest research centre in electrical engineering and plasma in France. LAPLACE has worked on fuel cells for about 25 years and...</summary>
-  </entry>
-  <entry>
-    <title>FSE PhD President's Doctoral Scholarship: Business Model Innovation and Strategic Coordination in Circular Critical Material Value Chains: An Evolutionary and Agent-Based Modelling of Electric Vehicle Batteries · The University of Manchester (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTP467/fse-phd-presidents-doctoral-scholarship-business-model-innovation-and-strategic-coordination-in-circular-critical-material-value-chains-an-evolutionary-and-agent-based-modelling-of-electric-vehicle-batteries" rel="alternate" />
-    <id>urn:uuid:ec3537e0-6bb7-587e-93cb-ae3e8dfe52b4</id>
-    <updated>2026-11-10T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>The University of Manchester · Manchester, GB · Deadline: 2026-12-18 · Topics: Electrical engineering</summary>
-  </entry>
-  <entry>
-    <title>FSE PhD President's Doctoral Scholarship: Novel electronics for sensing electrical-cellular interactions · The University of Manchester (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTP449/fse-phd-presidents-doctoral-scholarship-novel-electronics-for-sensing-electrical-cellular-interactions" rel="alternate" />
-    <id>urn:uuid:8e0f151f-2ec2-5be1-bc53-8be85173506e</id>
-    <updated>2026-11-10T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>The University of Manchester · Manchester, GB · Deadline: 2026-12-18 · Topics: Electrical engineering</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: : High-Fidelity Electromagnetic-Thermal Modelling of Litz Windings for Next-Generation Cryogenic Machines · The University of Manchester (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTO950/phd-studentship-high-fidelity-electromagnetic-thermal-modelling-of-litz-windings-for-next-generation-cryogenic-machines" rel="alternate" />
-    <id>urn:uuid:4d16a371-c6d9-514e-af53-ce11ad7bca0f</id>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>The University of Manchester · Manchester, GB · Deadline: 2027-02-09 · Topics: Electrical engineering</summary>
-  </entry>
-  <entry>
-    <title>PhD in Free-Space Optical and Radio Communications for Tropospheric Future Networks (ANCHOR) · TU/e (NL)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/478775" rel="alternate" />
-    <id>urn:uuid:bc423b02-db18-569a-a65e-7d3747354bfe</id>
-    <updated>2026-11-08T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>TU/e · Netherlands, NL · Deadline: 2026-12-07 · Topics: Electrical engineering
-
-Are you passionate about working on next-generation wireless communications? We foresee a future where lasers light up the sky and provide seamless connectivity for space and tropospheric networks, together with radio communications. In this PhD research you will study fundamental limits in free...</summary>
-  </entry>
-  <entry>
     <title>Up to 10 Research Assistants (PhD positions) (f/m/d) · Paderborn University (DE)</title>
     <link href="https://www.nature.com/naturecareers/job/12865980/up-to-10-research-assistants-phd-positions-f-m-d-/" rel="alternate" />
     <id>urn:uuid:f565b73a-2b96-5fe5-9444-399f590658c2</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <published>2026-10-22T00:00:00Z</published>
     <category term="electrical" label="Electrical engineering" />
     <summary>Paderborn University · Paderborn (Stadt), Nordrhein-Westfalen, DE · Deadline: not stated · Topics: Electrical engineering
@@ -208,10 +29,34 @@ Are you passionate about working on next-generation wireless communications? We 
 Salary level 13 TV-L: The PhD positions are offered in the fields of experimental and theoretical physics, electrical engineering, computer science and mathematics.</summary>
   </entry>
   <entry>
+    <title>FSE PhD President's Doctoral Scholarship: Business Model Innovation and Strategic Coordination in Circular Critical Material Value Chains: An Evolutionary and Agent-Based Modelling of Electric Vehicle Batteries · The University of Manchester (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTP467/fse-phd-presidents-doctoral-scholarship-business-model-innovation-and-strategic-coordination-in-circular-critical-material-value-chains-an-evolutionary-and-agent-based-modelling-of-electric-vehicle-batteries" rel="alternate" />
+    <id>urn:uuid:ec3537e0-6bb7-587e-93cb-ae3e8dfe52b4</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>The University of Manchester · Manchester, GB · Deadline: 2026-12-18 · Topics: Electrical engineering</summary>
+  </entry>
+  <entry>
+    <title>FSE PhD President's Doctoral Scholarship: Novel Electronics for Sensing Electrical-cellular Interactions · The University of Manchester (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTP449/fse-phd-presidents-doctoral-scholarship-novel-electronics-for-sensing-electrical-cellular-interactions" rel="alternate" />
+    <id>urn:uuid:8e0f151f-2ec2-5be1-bc53-8be85173506e</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>The University of Manchester · Manchester, GB · Deadline: 2026-12-18 · Topics: Electrical engineering</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: : High-Fidelity Electromagnetic-Thermal Modelling of Litz Windings for Next-Generation Cryogenic Machines · The University of Manchester (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTO950/phd-studentship-high-fidelity-electromagnetic-thermal-modelling-of-litz-windings-for-next-generation-cryogenic-machines" rel="alternate" />
+    <id>urn:uuid:4d16a371-c6d9-514e-af53-ce11ad7bca0f</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>The University of Manchester · Manchester, GB · Deadline: 2027-02-09 · Topics: Electrical engineering</summary>
+  </entry>
+  <entry>
     <title>PhD Studentship: High-Efficiency Power Electronics for AI Data Centres and Net-Zero Grids · University of Warwick (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTJ858/phd-studentship-high-efficiency-power-electronics-for-ai-data-centres-and-net-zero-grids" rel="alternate" />
     <id>urn:uuid:6b1c6aaf-d17f-5888-9e95-0667e7e9161a</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <category term="ai" label="Artificial intelligence" />
     <category term="cloud" label="Cloud computing" />
@@ -221,7 +66,7 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <title>PhD Studentship: Click-to-Connect Cytochromes: Modular Components for Sustainable Electrical Circuits · University of East Anglia (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTJ520/phd-studentship-click-to-connect-cytochromes-modular-components-for-sustainable-electrical-circuits" rel="alternate" />
     <id>urn:uuid:e6f9e698-f91c-5753-a74f-e8727e151830</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <summary>University of East Anglia · Norwich, GB · Deadline: 2026-11-30 · Topics: Electrical engineering</summary>
   </entry>
@@ -229,7 +74,7 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <title>PhD Studentship: Data-driven Control Engineering for Large-scale Uncertain Systems · University of Oxford (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTJ272/phd-studentship-data-driven-control-engineering-for-large-scale-uncertain-systems" rel="alternate" />
     <id>urn:uuid:0b9f8eb4-af65-5631-b28d-6c62fb0707bc</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <summary>University of Oxford · Oxford, GB · Deadline: 2026-12-02 · Topics: Electrical engineering</summary>
   </entry>
@@ -237,7 +82,7 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <title>PhD Studentship: Research Studentship in Control Engineering- Sustainable and Circular AI Systems · University of Oxford (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTJ125/phd-studentship-research-studentship-in-control-engineering-sustainable-and-circular-ai-systems" rel="alternate" />
     <id>urn:uuid:51e15cc7-6405-56a0-9103-4c3d3bbda500</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <category term="ai" label="Artificial intelligence" />
     <summary>University of Oxford · Oxford, GB · Deadline: 2026-12-02 · Topics: Electrical engineering, Artificial intelligence</summary>
@@ -246,7 +91,7 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <title>PhD Project: Microgrid Resilience · University of Nottingham (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTJ094/phd-project-microgrid-resilience" rel="alternate" />
     <id>urn:uuid:facd2550-ddac-5ff7-b539-56ca6919c20a</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <summary>University of Nottingham · Nottingham, GB · Deadline: 2027-01-21 · Topics: Electrical engineering</summary>
   </entry>
@@ -254,15 +99,24 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <title>PhD - EPSRC - Topological and Other Types of Photonics Devices for Sensing, Modulation and Other Applications · The University of Manchester (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTH368/phd-epsrc-topological-and-other-types-of-photonics-devices-for-sensing-modulation-and-other-applications" rel="alternate" />
     <id>urn:uuid:dd73e328-cbf9-5538-9aff-86f6a6484c16</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <summary>The University of Manchester · Manchester, GB · Deadline: 2027-01-31 · Topics: Electrical engineering</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship (Part-Time) in Control Systems and Robotics (Postgraduate Research Teaching Associate) · The University of Manchester (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTG045/phd-studentship-part-time-in-control-systems-and-robotics-postgraduate-research-teaching-associate" rel="alternate" />
+    <id>urn:uuid:9c5b18ee-7f4a-5d8f-acb3-c54f1f1055b4</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="robotics" label="Robotics" />
+    <category term="electrical" label="Electrical engineering" />
+    <summary>The University of Manchester · Manchester, GB · Deadline: 2026-12-31 · Topics: Robotics, Electrical engineering</summary>
   </entry>
   <entry>
     <title>PhD Studentship: Source-Independent Protection for Inverter-Dominated Power Networks · The University of Manchester (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTD884/phd-studentship-source-independent-protection-for-inverter-dominated-power-networks" rel="alternate" />
     <id>urn:uuid:2506919c-91f2-5a21-ac2b-da4c57b94b81</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <summary>The University of Manchester · Manchester, GB · Deadline: 2026-11-30 · Topics: Electrical engineering</summary>
   </entry>
@@ -270,7 +124,7 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <title>PhD Project (UK Students Only) in Optically Controlled Radio-Frequency Integrated Circuits · University of Bristol (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTA531/phd-project-uk-students-only-in-optically-controlled-radio-frequency-integrated-circuits" rel="alternate" />
     <id>urn:uuid:bf333c51-0817-5028-b673-66036811057f</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <summary>University of Bristol · Bristol, GB · Deadline: 2026-12-23 · Topics: Electrical engineering</summary>
   </entry>
@@ -278,7 +132,7 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <title>PhD Studentship: Bioresorbable Intestinal Devices with Embedded Resorbable Sensors for Gastrointestinal Monitoring · University of Birmingham (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DSZ327/phd-studentship-bioresorbable-intestinal-devices-with-embedded-resorbable-sensors-for-gastrointestinal-monitoring" rel="alternate" />
     <id>urn:uuid:b45ec0d9-d42b-5698-b0e8-350b25fef838</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-07 · Topics: Electrical engineering</summary>
   </entry>
@@ -286,18 +140,8 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <title>PhD Studentship - Arc Fault Analysis in Modern Aerospace Power Drive Systems · The University of Manchester (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DSW590/phd-studentship-arc-fault-analysis-in-modern-aerospace-power-drive-systems" rel="alternate" />
     <id>urn:uuid:43b79b2b-b31a-5772-9246-0f18face3ea4</id>
-    <updated>2026-11-01T00:00:00Z</updated>
+    <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <summary>The University of Manchester · Manchester, GB · Deadline: 2026-12-09 · Topics: Electrical engineering</summary>
-  </entry>
-  <entry>
-    <title>MSCA Doctoral Network INTELLASE – Two Doctoral Researcher Positions in Intelligent Laser Precision Manufacturing · University of Ljubljana (SI)</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/476558" rel="alternate" />
-    <id>urn:uuid:44aba26c-c1a9-58d5-b1da-93e998b06adb</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>University of Ljubljana · Slovenia, SI · Deadline: 2026-12-15 · Topics: Electrical engineering
-
-The University of Ljubljana offers two full-time doctoral researcher positions, each with a planned employment duration of 36 months, within the Horizon Europe Marie Skłodowska-Curie Actions Doctoral Network INTELLASE (Intelligent Laser Precision Manufacturing https://cordis.europa.eu/project/id ...</summary>
   </entry>
 </feed>
