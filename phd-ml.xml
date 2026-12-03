@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Machine learning</title>
   <id>urn:uuid:cc4b423c-96d2-52d2-8b55-db33093552e9</id>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship: EPSRC IDLA Studentship - Fusion of Multi-Modal Data in Nonlinear System Modelling by using Machine Learning techniques · University of Cambridge (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTV481/phd-studentship-epsrc-idla-studentship-fusion-of-multi-modal-data-in-nonlinear-system-modelling-by-using-machine-learning-techniques" rel="alternate" />
+    <id>urn:uuid:7909cedc-397b-59b7-868c-6038aaf9d94c</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <category term="ml" label="Machine learning" />
+    <summary>University of Cambridge · Cambridge, GB · Deadline: 2027-02-28 · Topics: Machine learning</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Machine Learning and Advanced Mesh Deformation for Coupled Fluid–Structure Simulations · University of Surrey (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTV080/phd-studentship-machine-learning-and-advanced-mesh-deformation-for-coupled-fluidstructure-simulations" rel="alternate" />
+    <id>urn:uuid:81015167-4326-539d-9f53-b6bea2959168</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <category term="ml" label="Machine learning" />
+    <summary>University of Surrey · Guildford, GB · Deadline: 2027-01-17 · Topics: Machine learning</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Decoding Charge Dynamics in Triboelectric Nanogenerators with Physics-Informed Neural Networks · University of Exeter (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTS098/phd-studentship-decoding-charge-dynamics-in-triboelectric-nanogenerators-with-physics-informed-neural-networks" rel="alternate" />
+    <id>urn:uuid:f5a008c9-8598-5162-ae1d-06ca4afe9100</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <category term="ml" label="Machine learning" />
+    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-09 · Topics: Machine learning</summary>
+  </entry>
   <entry>
     <title>PhD scholarship in T Cell Immunoinformatics - DTU Health Tech · Technical University of Denmark (DTU) (DK)</title>
     <link href="https://www.nature.com/naturecareers/job/12867322/phd-scholarship-in-t-cell-immunoinformatics-dtu-health-tech/" rel="alternate" />
