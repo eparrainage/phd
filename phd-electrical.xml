@@ -2,10 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Electrical engineering</title>
   <id>urn:uuid:f77c2582-b187-546d-b4bf-19071aa0493e</id>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship - High-Throughput Formulation and AI-Guided Optimisation of Advanced Thermal Interface Materials for Offshore Wind Generators · The University of Manchester (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTW182/phd-studentship-high-throughput-formulation-and-ai-guided-optimisation-of-advanced-thermal-interface-materials-for-offshore-wind-generators" rel="alternate" />
+    <id>urn:uuid:1916af69-74f0-54a5-b66a-d0d08ef26f79</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <category term="ai" label="Artificial intelligence" />
+    <summary>The University of Manchester · Manchester, GB · Deadline: 2027-03-04 · Topics: Electrical engineering, Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Suppressing Incoherent Scatter in THz Communications · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTV183/phd-studentship-suppressing-incoherent-scatter-in-thz-communications" rel="alternate" />
+    <id>urn:uuid:3f821c70-2157-5dd8-9ad6-58dc490489b9</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-15 · Topics: Electrical engineering</summary>
+  </entry>
   <entry>
     <title>PhD scholarship in Thermal Management of Electric Vehicle Batteries and Charging Systems ....... · Technical University of Denmark (DTU) (DK)</title>
     <link href="https://www.nature.com/naturecareers/job/12866893/phd-scholarship-in-thermal-management-of-electric-vehicle-batteries-and-charging-systems-/" rel="alternate" />
