@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Machine learning</title>
   <id>urn:uuid:cc4b423c-96d2-52d2-8b55-db33093552e9</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship: Integrating Experimental Advances with Machine Learning for Digital Transformation in Materials Performance Evaluation and Structural Integrity · University of Surrey (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTV653/phd-studentship-integrating-experimental-advances-with-machine-learning-for-digital-transformation-in-materials-performance-evaluation-and-structural-integrity" rel="alternate" />
+    <id>urn:uuid:e45bdf55-3949-5beb-bb12-b567f38be404</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="ml" label="Machine learning" />
+    <summary>University of Surrey · Guildford, GB · Deadline: 2027-01-15 · Topics: Machine learning</summary>
+  </entry>
   <entry>
     <title>PhD Studentship: EPSRC IDLA Studentship - Fusion of Multi-Modal Data in Nonlinear System Modelling by using Machine Learning techniques · University of Cambridge (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTV481/phd-studentship-epsrc-idla-studentship-fusion-of-multi-modal-data-in-nonlinear-system-modelling-by-using-machine-learning-techniques" rel="alternate" />
