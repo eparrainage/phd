@@ -2,10 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Electrical engineering</title>
   <id>urn:uuid:f77c2582-b187-546d-b4bf-19071aa0493e</id>
-  <updated>2026-12-04T00:00:00Z</updated>
+  <updated>2026-12-06T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD in Hybrid Observers for Neuromorphic and High-Performance State Estimation · TU/e (NL)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485628" rel="alternate" />
+    <id>urn:uuid:2ff07709-c0f9-5e8c-bca3-119f7b1e46ba</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>TU/e · Netherlands, NL · Deadline: 2027-01-10 · Topics: Electrical engineering
+
+Are you fascinated by state observers that combine continuous-time dynamics with discrete jumps? As a PhD candidate, you will design such hybrid observers for continuous-time systems with rigorous guarantees, using switching to improve performance and spikes to enable neuromorphic sensing and...</summary>
+  </entry>
+  <entry>
+    <title>PhD on Hardware-Accelerated Edge AI · TU/e (NL)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485626" rel="alternate" />
+    <id>urn:uuid:d7cc14e0-013b-5828-95b0-bd12183da235</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <category term="ai" label="Artificial intelligence" />
+    <summary>TU/e · Netherlands, NL · Deadline: 2027-01-04 · Topics: Electrical engineering, Artificial intelligence
+
+Are you interested in designing energy-efficient AI hardware and bringing AI to the edge? Join us to explore how to make AI chips faster, smaller, and more energy-efficient.InformationThe Interconnected Resource-aware Intelligent Systems (IRIS) cluster at Eindhoven University of Technology (TU/e)...</summary>
+  </entry>
+  <entry>
+    <title>PhD In Multi-Physics Modelling of Atrial Fibrillation and Thrombus Formation · TU/e (NL)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485623" rel="alternate" />
+    <id>urn:uuid:13400c3a-cce4-531b-a068-78a88fe5f59b</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>TU/e · Netherlands, NL · Deadline: 2027-01-05 · Topics: Electrical engineering
+
+Atrial fibrillation (AF) is the most prevalent sustained cardiac arrhythmia and a major risk factor for ischaemic stroke. During AF, disorganised electrical activation impairs atrial contraction. This alters the haemodynamics of the atria, producing regions of low velocity and long blood residence...</summary>
+  </entry>
   <entry>
     <title>PhD Studentship - High-Throughput Formulation and AI-Guided Optimisation of Advanced Thermal Interface Materials for Offshore Wind Generators · The University of Manchester (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTW182/phd-studentship-high-throughput-formulation-and-ai-guided-optimisation-of-advanced-thermal-interface-materials-for-offshore-wind-generators" rel="alternate" />
