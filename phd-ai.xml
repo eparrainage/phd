@@ -2,10 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Artificial intelligence</title>
   <id>urn:uuid:0ba549f2-5dbb-5864-8d41-d2c85a37fc69</id>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship in Artificial Intelligence – Small Models, Smart Satellites: Efficient Vision-Language AI for Earth Observation · Newcastle University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTX213/phd-studentship-in-artificial-intelligence-small-models-smart-satellites-efficient-vision-language-ai-for-earth-observation" rel="alternate" />
+    <id>urn:uuid:dd97cfd2-0391-5ef2-b797-f92585ae423b</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Newcastle University · Newcastle upon Tyne, GB · Deadline: 2027-02-17 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship in Electrical and Electronic Engineering – Trustworthy Multimodal AI for Resource-Constrained Real-World Systems · Newcastle University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTX203/phd-studentship-in-electrical-and-electronic-engineering-trustworthy-multimodal-ai-for-resource-constrained-real-world-systems" rel="alternate" />
+    <id>urn:uuid:f7e3b7e2-3ac4-591d-ad58-4b9cd7e05ea9</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Newcastle University · Newcastle upon Tyne, GB · Deadline: 2027-02-17 · Topics: Electrical engineering, Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Robotics and AI for the recovery of critical material magnets from end-of-life products · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTX093/phd-studentship-robotics-and-ai-for-the-recovery-of-critical-material-magnets-from-end-of-life-products" rel="alternate" />
+    <id>urn:uuid:8ff57a0e-ce51-5241-8a84-eade6bbfb1ae</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="robotics" label="Robotics" />
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-03 · Topics: Robotics, Artificial intelligence</summary>
+  </entry>
   <entry>
     <title>PhD on Hardware-Accelerated Edge AI · TU/e (NL)</title>
     <link href="https://euraxess.ec.europa.eu/jobs/485626" rel="alternate" />

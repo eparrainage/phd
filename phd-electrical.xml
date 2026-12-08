@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Electrical engineering</title>
   <id>urn:uuid:f77c2582-b187-546d-b4bf-19071aa0493e</id>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD studentship in Electrical and Electronic Engineering – Energy-Proportional Signal Acquisition for Spaceborne RF Sensing · Newcastle University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTX228/phd-studentship-in-electrical-and-electronic-engineering-energy-proportional-signal-acquisition-for-spaceborne-rf-sensing" rel="alternate" />
+    <id>urn:uuid:5a0b368c-f754-56da-917b-40b0b5ab2c25</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>Newcastle University · Newcastle upon Tyne, GB · Deadline: 2027-02-17 · Topics: Electrical engineering</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship in Electrical and Electronic Engineering – Trustworthy Multimodal AI for Resource-Constrained Real-World Systems · Newcastle University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTX203/phd-studentship-in-electrical-and-electronic-engineering-trustworthy-multimodal-ai-for-resource-constrained-real-world-systems" rel="alternate" />
+    <id>urn:uuid:f7e3b7e2-3ac4-591d-ad58-4b9cd7e05ea9</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Newcastle University · Newcastle upon Tyne, GB · Deadline: 2027-02-17 · Topics: Electrical engineering, Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Distributed Passive Radar Imaging Using Satellite Illuminators of Opportunity · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTX102/phd-studentship-distributed-passive-radar-imaging-using-satellite-illuminators-of-opportunity" rel="alternate" />
+    <id>urn:uuid:5c7eda3c-54bc-5794-81cd-76fa31025de8</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-03-04 · Topics: Electrical engineering</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Impacts from the Space Radiation Environment · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTX097/phd-studentship-impacts-from-the-space-radiation-environment" rel="alternate" />
+    <id>urn:uuid:85b5e12d-1424-5971-901f-911c6eb88060</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-03-04 · Topics: Electrical engineering</summary>
+  </entry>
   <entry>
     <title>PhD in Hybrid Observers for Neuromorphic and High-Performance State Estimation · TU/e (NL)</title>
     <link href="https://euraxess.ec.europa.eu/jobs/485628" rel="alternate" />
