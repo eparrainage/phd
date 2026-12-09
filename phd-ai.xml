@@ -2,10 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Artificial intelligence</title>
   <id>urn:uuid:0ba549f2-5dbb-5864-8d41-d2c85a37fc69</id>
-  <updated>2026-12-08T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship in Electrical and Electronic Engineering – Tapestry: Plug-and-Play AI for Cheaper, Explainable and Energy-Efficient Chip Design · Newcastle University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTX608/phd-studentship-in-electrical-and-electronic-engineering-tapestry-plug-and-play-ai-for-cheaper-explainable-and-energy-efficient-chip-design" rel="alternate" />
+    <id>urn:uuid:45df7bbf-34c5-5645-821c-2977bf2d6803</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Newcastle University · Newcastle upon Tyne, GB · Deadline: 2027-02-17 · Topics: Electrical engineering, Artificial intelligence</summary>
+  </entry>
   <entry>
     <title>PhD Studentship in Artificial Intelligence – Small Models, Smart Satellites: Efficient Vision-Language AI for Earth Observation · Newcastle University (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTX213/phd-studentship-in-artificial-intelligence-small-models-smart-satellites-efficient-vision-language-ai-for-earth-observation" rel="alternate" />
@@ -172,54 +181,6 @@ EUR 39,649: Mapping the Origins of Chromosomal Instability in Cancer using AI</s
     <updated>2026-11-30T00:00:00Z</updated>
     <category term="ai" label="Artificial intelligence" />
     <summary>Manchester Metropolitan University · Manchester, GB · Deadline: 2027-02-02 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: AI-Enabled Smart Spectroscopy Pixels: Revealing Microbial Responses to Antibiotics · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTL171/phd-studentship-ai-enabled-smart-spectroscopy-pixels-revealing-microbial-responses-to-antibiotics" rel="alternate" />
-    <id>urn:uuid:ec763482-7dbd-5cdb-9452-996547d72523</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Digital Movement Biomarkers of Mood and Fatigue in Older Adults: Using Computer Vision, Artificial Intelligence and Functional Movement Analysis to Detect Anxiety, Depression and Fatigue in People With and Without Multiple longterm conditions · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTL118/phd-studentship-digital-movement-biomarkers-of-mood-and-fatigue-in-older-adults-using-computer-vision-artificial-intelligence-and-functional-movement-analysis-to-detect-anxiety-depression-and-fatigue-in-people-with-and-without-multiple-longterm-conditions" rel="alternate" />
-    <id>urn:uuid:61ef37c2-e1ea-52c7-8143-5e34fc7cfcc4</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Improving Artificial Intelligence through Neuroscience · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTL061/phd-studentship-improving-artificial-intelligence-through-neuroscience" rel="alternate" />
-    <id>urn:uuid:8fbec859-4f5f-59d9-ba04-7faa7388231d</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Physics-Informed AI and Experimental Modelling of Ocean Mixing: From Fracture Zones to Ocean Ventilation · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTL053/phd-studentship-physics-informed-ai-and-experimental-modelling-of-ocean-mixing-from-fracture-zones-to-ocean-ventilation" rel="alternate" />
-    <id>urn:uuid:20fd7365-83d5-58d9-9237-a5c27777d9d7</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Beyond Pilots: De-Risking the Scale-Up of Artificial Intelligence in Digitally Enabled Circular Supply Chains · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTK939/phd-studentship-beyond-pilots-de-risking-the-scale-up-of-artificial-intelligence-in-digitally-enabled-circular-supply-chains" rel="alternate" />
-    <id>urn:uuid:ed1a7d20-b9cf-5a92-a854-4c817b1624ff</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Sovereign Agentic AI: Distilling Small Language Model Agents for Local Deployment · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTK885/phd-studentship-sovereign-agentic-ai-distilling-small-language-model-agents-for-local-deployment" rel="alternate" />
-    <id>urn:uuid:e02b4ddc-67e5-57a9-bce7-a68b43043ab1</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-08 · Topics: Artificial intelligence</summary>
   </entry>
   <entry>
     <title>Efficient Physical AI for Real-World Robotics – Funded PhD Studentship · Durham University (GB)</title>
