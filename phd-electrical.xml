@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Electrical engineering</title>
   <id>urn:uuid:f77c2582-b187-546d-b4bf-19071aa0493e</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship - Arc Fault Analysis in Modern Aerospace Power Drive Systems · The University of Manchester (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTY013/phd-studentship-arc-fault-analysis-in-modern-aerospace-power-drive-systems" rel="alternate" />
+    <id>urn:uuid:c8509302-d3eb-56b5-9bf2-ee10df62774f</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>The University of Manchester · Manchester, GB · Deadline: 2027-03-10 · Topics: Electrical engineering</summary>
+  </entry>
   <entry>
     <title>PhD studentship in Electrical and Electronic Engineering - Shore Power Ready: Predicting Port-Side Electricity Demand Peaks to Accelerate Cold Ironing · Newcastle University (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTX627/phd-studentship-in-electrical-and-electronic-engineering-shore-power-ready-predicting-port-side-electricity-demand-peaks-to-accelerate-cold-ironing" rel="alternate" />
@@ -206,13 +214,5 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-07 · Topics: Electrical engineering</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship - Arc Fault Analysis in Modern Aerospace Power Drive Systems · The University of Manchester (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DSW590/phd-studentship-arc-fault-analysis-in-modern-aerospace-power-drive-systems" rel="alternate" />
-    <id>urn:uuid:43b79b2b-b31a-5772-9246-0f18face3ea4</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>The University of Manchester · Manchester, GB · Deadline: 2026-12-09 · Topics: Electrical engineering</summary>
   </entry>
 </feed>

@@ -2,10 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Cybersecurity</title>
   <id>urn:uuid:803fbc15-b75f-5c09-a22f-fae08834b530</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship: Robust, Certified, and Scalable Federated Machine Unlearning for Privacy-Preserving AI · University of Surrey (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTX785/phd-studentship-robust-certified-and-scalable-federated-machine-unlearning-for-privacy-preserving-ai" rel="alternate" />
+    <id>urn:uuid:e4198308-117e-5c99-867b-9df37839c1bf</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <category term="cybersecurity" label="Cybersecurity" />
+    <summary>University of Surrey · Guildford, GB · Deadline: 2027-01-17 · Topics: Artificial intelligence, Cybersecurity</summary>
+  </entry>
   <entry>
     <title>PhD Studentship: Post-quantum primitives for secure multi-user cloud storage · University of Surrey (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTV436/phd-studentship-post-quantum-primitives-for-secure-multi-user-cloud-storage" rel="alternate" />

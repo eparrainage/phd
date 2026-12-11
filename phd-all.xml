@@ -2,10 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: engineering, AI and computing</title>
   <id>urn:uuid:c13c8e4e-87af-5e7a-8dea-e68d91580eaa</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship - Arc Fault Analysis in Modern Aerospace Power Drive Systems · The University of Manchester (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTY013/phd-studentship-arc-fault-analysis-in-modern-aerospace-power-drive-systems" rel="alternate" />
+    <id>urn:uuid:c8509302-d3eb-56b5-9bf2-ee10df62774f</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>The University of Manchester · Manchester, GB · Deadline: 2027-03-10 · Topics: Electrical engineering</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: Robust, Certified, and Scalable Federated Machine Unlearning for Privacy-Preserving AI · University of Surrey (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTX785/phd-studentship-robust-certified-and-scalable-federated-machine-unlearning-for-privacy-preserving-ai" rel="alternate" />
+    <id>urn:uuid:e4198308-117e-5c99-867b-9df37839c1bf</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <category term="cybersecurity" label="Cybersecurity" />
+    <summary>University of Surrey · Guildford, GB · Deadline: 2027-01-17 · Topics: Artificial intelligence, Cybersecurity</summary>
+  </entry>
   <entry>
     <title>PhD studentship in Electrical and Electronic Engineering - Shore Power Ready: Predicting Port-Side Electricity Demand Peaks to Accelerate Cold Ironing · Newcastle University (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTX627/phd-studentship-in-electrical-and-electronic-engineering-shore-power-ready-predicting-port-side-electricity-demand-peaks-to-accelerate-cold-ironing" rel="alternate" />
@@ -194,14 +211,6 @@ Atrial fibrillation (AF) is the most prevalent sustained cardiac arrhythmia and 
     <updated>2026-12-03T00:00:00Z</updated>
     <category term="ml" label="Machine learning" />
     <summary>University of Surrey · Guildford, GB · Deadline: 2027-01-17 · Topics: Machine learning</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: Decoding Charge Dynamics in Triboelectric Nanogenerators with Physics-Informed Neural Networks · University of Exeter (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTS098/phd-studentship-decoding-charge-dynamics-in-triboelectric-nanogenerators-with-physics-informed-neural-networks" rel="alternate" />
-    <id>urn:uuid:f5a008c9-8598-5162-ae1d-06ca4afe9100</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="ml" label="Machine learning" />
-    <summary>University of Exeter · Exeter, GB · Deadline: 2026-12-09 · Topics: Machine learning</summary>
   </entry>
   <entry>
     <title>PhD Studentship: Artificial Intelligence for Accelerating Unsteady Fluid Flow Simulations · University of Surrey (GB)</title>
@@ -524,14 +533,6 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <updated>2026-11-30T00:00:00Z</updated>
     <category term="electromechanical" label="Electromechanical &amp; mechatronics" />
     <summary>University of Nottingham · Nottingham, GB · Deadline: 2026-12-14 · Topics: Electromechanical &amp; mechatronics</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship - Arc Fault Analysis in Modern Aerospace Power Drive Systems · The University of Manchester (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DSW590/phd-studentship-arc-fault-analysis-in-modern-aerospace-power-drive-systems" rel="alternate" />
-    <id>urn:uuid:43b79b2b-b31a-5772-9246-0f18face3ea4</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="electrical" label="Electrical engineering" />
-    <summary>The University of Manchester · Manchester, GB · Deadline: 2026-12-09 · Topics: Electrical engineering</summary>
   </entry>
   <entry>
     <title>PhD Position F/M AI Agents and Privacy — Planning and Decision-Making with a Minimum of Personal Data · Inria (PETSCRAFT) (FR)</title>
