@@ -1,14 +1,14 @@
 {
  "page": "phd",
- "count": 66,
- "new": 12,
- "updated": "2026-12-11",
+ "count": 65,
+ "new": 6,
+ "updated": "2026-12-12",
  "by": {
   "topic": {
    "robotics": 7,
    "electromechanical": 1,
    "electrical": 24,
-   "ai": 26,
+   "ai": 25,
    "ml": 14,
    "cybersecurity": 4
   }
