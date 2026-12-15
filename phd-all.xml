@@ -2,10 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: engineering, AI and computing</title>
   <id>urn:uuid:c13c8e4e-87af-5e7a-8dea-e68d91580eaa</id>
-  <updated>2026-12-11T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship - Auditing Access Control in Agentic Systems · Manchester Metropolitan University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTY797/phd-studentship-auditing-access-control-in-agentic-systems" rel="alternate" />
+    <id>urn:uuid:fe48251e-7697-50c3-9f3b-ac0e144e2208</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Manchester Metropolitan University · Manchester, GB · Deadline: 2027-02-18 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship - Multimodal Agentic AI for Trustworthy Healthcare · Manchester Metropolitan University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTY793/phd-studentship-multimodal-agentic-ai-for-trustworthy-healthcare" rel="alternate" />
+    <id>urn:uuid:f0f98807-5fe3-5bfd-a58b-a98292d9d9f9</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Manchester Metropolitan University · Manchester, GB · Deadline: 2027-02-19 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship - Advanced Electromagnetic Non-Destructive Evaluation for Next-Generation Manufacturing · The University of Manchester (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTY699/phd-studentship-advanced-electromagnetic-non-destructive-evaluation-for-next-generation-manufacturing" rel="alternate" />
+    <id>urn:uuid:fe4fd7dd-26e4-558d-a9d7-8de220ed37e9</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>The University of Manchester · Manchester, GB · Deadline: 2027-03-14 · Topics: Electrical engineering</summary>
+  </entry>
+  <entry>
+    <title>Phd Joint inversion and machine learning for deep geological storage F/M · BRGM (FR)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/487362" rel="alternate" />
+    <id>urn:uuid:cf42dda5-d3cd-59a1-a492-ab2892bdb0cc</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="ml" label="Machine learning" />
+    <summary>BRGM · France, FR · Deadline: 2027-01-10 · Topics: Machine learning
+
+Context and contributions of the positionThe PhD will be carried out within the Subsurface Energy and Storage Potential unit (PSE) of BRGM's Energy and Decarbonation Directorate (DED), based in Orléans. With around 20 research engineers and doctoral students, this unit has recognised expertise in...</summary>
+  </entry>
   <entry>
     <title>PhD Studentship - Arc Fault Analysis in Modern Aerospace Power Drive Systems · The University of Manchester (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTY013/phd-studentship-arc-fault-analysis-in-modern-aerospace-power-drive-systems" rel="alternate" />
@@ -495,14 +529,6 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <summary>The University of Manchester · Manchester, GB · Deadline: 2026-12-31 · Topics: Robotics, Electrical engineering</summary>
   </entry>
   <entry>
-    <title>PhD programme in Machine Learning Systems · The University of Edinburgh (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTD988/phd-programme-in-machine-learning-systems" rel="alternate" />
-    <id>urn:uuid:ad8c5e34-0cf8-5de8-a7e6-ffc9e3af0726</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="ml" label="Machine learning" />
-    <summary>The University of Edinburgh · Edinburgh, Hybrid, GB · Deadline: 2026-12-14 · Topics: Machine learning</summary>
-  </entry>
-  <entry>
     <title>PhD Project (UK Students Only) in Optically Controlled Radio-Frequency Integrated Circuits · University of Bristol (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTA531/phd-project-uk-students-only-in-optically-controlled-radio-frequency-integrated-circuits" rel="alternate" />
     <id>urn:uuid:bf333c51-0817-5028-b673-66036811057f</id>
@@ -517,14 +543,6 @@ Salary level 13 TV-L: The PhD positions are offered in the fields of experimenta
     <updated>2026-11-30T00:00:00Z</updated>
     <category term="electrical" label="Electrical engineering" />
     <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-07 · Topics: Electrical engineering</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship - Sustainable Multi-Sector Electrification Using Advanced Integrated Motor Drive Technologies · University of Nottingham (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DSX858/phd-studentship-sustainable-multi-sector-electrification-using-advanced-integrated-motor-drive-technologies" rel="alternate" />
-    <id>urn:uuid:cd9b0bd5-5f4c-535a-ab56-60ee43c6578a</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="electromechanical" label="Electromechanical &amp; mechatronics" />
-    <summary>University of Nottingham · Nottingham, GB · Deadline: 2026-12-14 · Topics: Electromechanical &amp; mechatronics</summary>
   </entry>
   <entry>
     <title>PhD Position F/M AI Agents and Privacy — Planning and Decision-Making with a Minimum of Personal Data · Inria (PETSCRAFT) (FR)</title>

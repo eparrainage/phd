@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Machine learning</title>
   <id>urn:uuid:cc4b423c-96d2-52d2-8b55-db33093552e9</id>
-  <updated>2026-12-04T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>Phd Joint inversion and machine learning for deep geological storage F/M · BRGM (FR)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/487362" rel="alternate" />
+    <id>urn:uuid:cf42dda5-d3cd-59a1-a492-ab2892bdb0cc</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="ml" label="Machine learning" />
+    <summary>BRGM · France, FR · Deadline: 2027-01-10 · Topics: Machine learning
+
+Context and contributions of the positionThe PhD will be carried out within the Subsurface Energy and Storage Potential unit (PSE) of BRGM's Energy and Decarbonation Directorate (DED), based in Orléans. With around 20 research engineers and doctoral students, this unit has recognised expertise in...</summary>
+  </entry>
   <entry>
     <title>PhD Studentship: Integrating Experimental Advances with Machine Learning for Digital Transformation in Materials Performance Evaluation and Structural Integrity · University of Surrey (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTV653/phd-studentship-integrating-experimental-advances-with-machine-learning-for-digital-transformation-in-materials-performance-evaluation-and-structural-integrity" rel="alternate" />
@@ -112,13 +122,5 @@ Competitive: The Section of Bioinformatics, DTU Health Tech is world leading wit
     <updated>2026-11-30T00:00:00Z</updated>
     <category term="ml" label="Machine learning" />
     <summary>University of Exeter · Exeter, GB · Deadline: 2027-01-05 · Topics: Machine learning</summary>
-  </entry>
-  <entry>
-    <title>PhD programme in Machine Learning Systems · The University of Edinburgh (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTD988/phd-programme-in-machine-learning-systems" rel="alternate" />
-    <id>urn:uuid:ad8c5e34-0cf8-5de8-a7e6-ffc9e3af0726</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="ml" label="Machine learning" />
-    <summary>The University of Edinburgh · Edinburgh, Hybrid, GB · Deadline: 2026-12-14 · Topics: Machine learning</summary>
   </entry>
 </feed>

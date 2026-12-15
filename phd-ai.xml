@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Artificial intelligence</title>
   <id>urn:uuid:0ba549f2-5dbb-5864-8d41-d2c85a37fc69</id>
-  <updated>2026-12-11T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship - Auditing Access Control in Agentic Systems · Manchester Metropolitan University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTY797/phd-studentship-auditing-access-control-in-agentic-systems" rel="alternate" />
+    <id>urn:uuid:fe48251e-7697-50c3-9f3b-ac0e144e2208</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Manchester Metropolitan University · Manchester, GB · Deadline: 2027-02-18 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship - Multimodal Agentic AI for Trustworthy Healthcare · Manchester Metropolitan University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTY793/phd-studentship-multimodal-agentic-ai-for-trustworthy-healthcare" rel="alternate" />
+    <id>urn:uuid:f0f98807-5fe3-5bfd-a58b-a98292d9d9f9</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Manchester Metropolitan University · Manchester, GB · Deadline: 2027-02-19 · Topics: Artificial intelligence</summary>
+  </entry>
   <entry>
     <title>PhD Studentship: Robust, Certified, and Scalable Federated Machine Unlearning for Privacy-Preserving AI · University of Surrey (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTX785/phd-studentship-robust-certified-and-scalable-federated-machine-unlearning-for-privacy-preserving-ai" rel="alternate" />
