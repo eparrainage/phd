@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Artificial intelligence</title>
   <id>urn:uuid:0ba549f2-5dbb-5864-8d41-d2c85a37fc69</id>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship - EPSRC IDLA: Proof-Carrying AI Kernels: Verified Agentic Migration of Arm Neon Code to SVE2 and SME · The University of Manchester (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTZ041/phd-studentship-epsrc-idla-proof-carrying-ai-kernels-verified-agentic-migration-of-arm-neon-code-to-sve2-and-sme" rel="alternate" />
+    <id>urn:uuid:5dfe72cd-8b2b-5540-89b0-b8fc755a6fd3</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>The University of Manchester · Manchester, GB · Deadline: 2027-01-30 · Topics: Artificial intelligence</summary>
+  </entry>
   <entry>
     <title>PhD Studentship - Auditing Access Control in Agentic Systems · Manchester Metropolitan University (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTY797/phd-studentship-auditing-access-control-in-agentic-systems" rel="alternate" />
@@ -231,14 +239,5 @@ EUR 39,649: Mapping the Origins of Chromosomal Instability in Cancer using AI</s
     <updated>2026-11-30T00:00:00Z</updated>
     <category term="ai" label="Artificial intelligence" />
     <summary>Inria (EPIONE) · Sophia Antipolis, FR · Deadline: 2026-12-30 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Position F/M PhD Position F/M: How does Reasoning with LLM Help Repair Vulnerabilities in Repo-level Software Projects? · Inria (PIRAT) (FR)</title>
-    <link href="https://jobs.inria.fr/public/classic/en/offres/2026-10614" rel="alternate" />
-    <id>urn:uuid:c0e1644c-2350-533f-9777-483f5e339f35</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <category term="cybersecurity" label="Cybersecurity" />
-    <summary>Inria (PIRAT) · Rennes, FR · Deadline: 2026-12-15 · Topics: Artificial intelligence, Cybersecurity</summary>
   </entry>
 </feed>

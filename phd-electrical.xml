@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Electrical engineering</title>
   <id>urn:uuid:f77c2582-b187-546d-b4bf-19071aa0493e</id>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship - Materials and Devices for Next-generation Sustainable Large-area Electronics · The University of Manchester (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTZ036/phd-studentship-materials-and-devices-for-next-generation-sustainable-large-area-electronics" rel="alternate" />
+    <id>urn:uuid:a91bd5e1-23cb-573c-b6e1-f8eff2034734</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>The University of Manchester · Manchester, GB · Deadline: 2027-04-30 · Topics: Electrical engineering</summary>
+  </entry>
   <entry>
     <title>PhD Studentship - Advanced Electromagnetic Non-Destructive Evaluation for Next-Generation Manufacturing · The University of Manchester (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTY699/phd-studentship-advanced-electromagnetic-non-destructive-evaluation-for-next-generation-manufacturing" rel="alternate" />
