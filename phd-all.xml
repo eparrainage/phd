@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: engineering, AI and computing</title>
   <id>urn:uuid:c13c8e4e-87af-5e7a-8dea-e68d91580eaa</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship: Bioresorbable Intestinal Devices with Embedded Resorbable Sensors for Gastrointestinal Monitoring · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DUA121/phd-studentship-bioresorbable-intestinal-devices-with-embedded-resorbable-sensors-for-gastrointestinal-monitoring" rel="alternate" />
+    <id>urn:uuid:f57bec30-50f3-527b-b426-a1bd0b19fb0a</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-07 · Topics: Electrical engineering</summary>
+  </entry>
+  <entry>
+    <title>Fully Funded PhD Studentships · Edinburgh Napier University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DTX958/fully-funded-phd-studentships" rel="alternate" />
+    <id>urn:uuid:28935902-d21d-5b07-90f8-83cb09141ba0</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="cybersecurity" label="Cybersecurity" />
+    <summary>Edinburgh Napier University · Edinburgh, GB · Deadline: 2027-01-15 · Topics: Cybersecurity</summary>
+  </entry>
   <entry>
     <title>PhD Studentship: Advanced Manufacturing and Materials for Next-Generation Electric Machines · University of Nottingham (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTZ638/phd-studentship-advanced-manufacturing-and-materials-for-next-generation-electric-machines" rel="alternate" />

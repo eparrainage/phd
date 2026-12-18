@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Electrical engineering</title>
   <id>urn:uuid:f77c2582-b187-546d-b4bf-19071aa0493e</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship: Bioresorbable Intestinal Devices with Embedded Resorbable Sensors for Gastrointestinal Monitoring · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DUA121/phd-studentship-bioresorbable-intestinal-devices-with-embedded-resorbable-sensors-for-gastrointestinal-monitoring" rel="alternate" />
+    <id>urn:uuid:f57bec30-50f3-527b-b426-a1bd0b19fb0a</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-07 · Topics: Electrical engineering</summary>
+  </entry>
   <entry>
     <title>PhD Studentship: Arc Fault Analysis in Modern Aerospace Power Drive Systems · The University of Manchester (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTZ492/phd-studentship-arc-fault-analysis-in-modern-aerospace-power-drive-systems" rel="alternate" />
