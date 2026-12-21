@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Artificial intelligence</title>
   <id>urn:uuid:0ba549f2-5dbb-5864-8d41-d2c85a37fc69</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship: Developing an AI Agent for Automated Reliability Modelling and Analysis of Complex Engineering Systems · University of Nottingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DUA955/phd-studentship-developing-an-ai-agent-for-automated-reliability-modelling-and-analysis-of-complex-engineering-systems" rel="alternate" />
+    <id>urn:uuid:738b81b5-4c1c-503a-82d7-45ee8155e018</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Nottingham · Nottingham, GB · Deadline: 2027-03-21 · Topics: Artificial intelligence</summary>
+  </entry>
   <entry>
     <title>PhD Studentship - EPSRC IDLA: Proof-Carrying AI Kernels: Verified Agentic Migration of Arm Neon Code to SVE2 and SME · The University of Manchester (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DTZ041/phd-studentship-epsrc-idla-proof-carrying-ai-kernels-verified-agentic-migration-of-arm-neon-code-to-sve2-and-sme" rel="alternate" />

@@ -2,10 +2,28 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: engineering, AI and computing</title>
   <id>urn:uuid:c13c8e4e-87af-5e7a-8dea-e68d91580eaa</id>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship: Developing an AI Agent for Automated Reliability Modelling and Analysis of Complex Engineering Systems · University of Nottingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DUA955/phd-studentship-developing-an-ai-agent-for-automated-reliability-modelling-and-analysis-of-complex-engineering-systems" rel="alternate" />
+    <id>urn:uuid:738b81b5-4c1c-503a-82d7-45ee8155e018</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>University of Nottingham · Nottingham, GB · Deadline: 2027-03-21 · Topics: Artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>PhD Fellowship in Quantum-Enhanced Security and Privacy in Distributed Systems · Job description The University of Stavanger (NO)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/489298" rel="alternate" />
+    <id>urn:uuid:597386a1-ea37-5465-b67c-b21c905c9e7a</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>Job description The University of Stavanger · Norway, NO · Deadline: 2027-01-24 · Topics: Electrical engineering
+
+The University of Stavanger invites applicants for a position as PhD Fellow in quantum-enhanced security and privacy in distributed systems at the Faculty of Science and Technology, Department of Electrical Engineering and Computer Science. The position is available from spring 2027.The PhD...</summary>
+  </entry>
   <entry>
     <title>PhD Studentship: Bioresorbable Intestinal Devices with Embedded Resorbable Sensors for Gastrointestinal Monitoring · University of Birmingham (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DUA121/phd-studentship-bioresorbable-intestinal-devices-with-embedded-resorbable-sensors-for-gastrointestinal-monitoring" rel="alternate" />
