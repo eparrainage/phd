@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Artificial intelligence</title>
   <id>urn:uuid:0ba549f2-5dbb-5864-8d41-d2c85a37fc69</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship in Computer Science: Can Artificial Intelligence Help Us Understand the Health of Our Ecosystems, Even When Important Information is Missing or Incomplete? · Newcastle University (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DUB342/phd-studentship-in-computer-science-can-artificial-intelligence-help-us-understand-the-health-of-our-ecosystems-even-when-important-information-is-missing-or-incomplete" rel="alternate" />
+    <id>urn:uuid:4ef69fcf-4b96-5bec-8214-8e9c8bd29e29</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Newcastle University · Newcastle upon Tyne, GB · Deadline: 2027-02-20 · Topics: Artificial intelligence</summary>
+  </entry>
   <entry>
     <title>PhD Studentship: Developing an AI Agent for Automated Reliability Modelling and Analysis of Complex Engineering Systems · University of Nottingham (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DUA955/phd-studentship-developing-an-ai-agent-for-automated-reliability-modelling-and-analysis-of-complex-engineering-systems" rel="alternate" />
@@ -174,14 +182,6 @@ EUR 39,649: Mapping the Origins of Chromosomal Instability in Cancer using AI</s
     <updated>2026-11-30T00:00:00Z</updated>
     <category term="ai" label="Artificial intelligence" />
     <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-06 · Topics: Artificial intelligence</summary>
-  </entry>
-  <entry>
-    <title>PhD Studentship: 3.5 Year PhD Studentship in Artificial Intelligence for Eliciting Patient Histories · UCL (GB)</title>
-    <link href="https://www.jobs.ac.uk/job/DTO349/phd-studentship-35-year-phd-studentship-in-artificial-intelligence-for-eliciting-patient-histories" rel="alternate" />
-    <id>urn:uuid:85616460-f1a4-587f-804f-16653f8af32c</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="ai" label="Artificial intelligence" />
-    <summary>UCL · London, GB · Deadline: 2026-12-21 · Topics: Artificial intelligence</summary>
   </entry>
   <entry>
     <title>UKRI Funded PhD in Safe Artificial Intelligence · University of York (GB)</title>
