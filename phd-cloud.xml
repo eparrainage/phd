@@ -2,8 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Cloud computing</title>
   <id>urn:uuid:f50c09de-2c6c-513f-80f7-bda9911eb1e4</id>
-  <updated>2026-01-01T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship: EPSRC Studentship - Grid Integration of Data Centres through Flexible Computing and Cooling · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DUB782/phd-studentship-epsrc-studentship-grid-integration-of-data-centres-through-flexible-computing-and-cooling" rel="alternate" />
+    <id>urn:uuid:e2480c5f-c3af-51e4-b028-cd54296475d7</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <category term="cloud" label="Cloud computing" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-31 · Topics: Electrical engineering, Cloud computing</summary>
+  </entry>
 </feed>

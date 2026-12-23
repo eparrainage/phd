@@ -2,10 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: engineering, AI and computing</title>
   <id>urn:uuid:c13c8e4e-87af-5e7a-8dea-e68d91580eaa</id>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD Studentship: EPSRC Studentship - Grid Integration of Data Centres through Flexible Computing and Cooling · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DUB782/phd-studentship-epsrc-studentship-grid-integration-of-data-centres-through-flexible-computing-and-cooling" rel="alternate" />
+    <id>urn:uuid:e2480c5f-c3af-51e4-b028-cd54296475d7</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <category term="cloud" label="Cloud computing" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-31 · Topics: Electrical engineering, Cloud computing</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: EPSRC Studentship - Planning Resilient Multi-Vector Energy Systems for Extreme Weather · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DUB775/phd-studentship-epsrc-studentship-planning-resilient-multi-vector-energy-systems-for-extreme-weather" rel="alternate" />
+    <id>urn:uuid:4a42118f-9420-5d05-82d3-100efd99d944</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-31 · Topics: Electrical engineering</summary>
+  </entry>
+  <entry>
+    <title>PhD Studentship: EPSRC Studentship - Electricity Market Design for Local Flexibility and National Balancing · University of Birmingham (GB)</title>
+    <link href="https://www.jobs.ac.uk/job/DUB769/phd-studentship-epsrc-studentship-electricity-market-design-for-local-flexibility-and-national-balancing" rel="alternate" />
+    <id>urn:uuid:017e52c3-f51c-5292-872f-4088b6a685b7</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>University of Birmingham · Birmingham, GB · Deadline: 2027-01-31 · Topics: Electrical engineering</summary>
+  </entry>
   <entry>
     <title>PhD Studentship in Computer Science: Modelling Healthy Brain Structure to find Abnormalities on MRI Scans using Deep Learning · Newcastle University (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DUB354/phd-studentship-in-computer-science-modelling-healthy-brain-structure-to-find-abnormalities-on-mri-scans-using-deep-learning" rel="alternate" />
