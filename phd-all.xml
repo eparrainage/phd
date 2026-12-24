@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: engineering, AI and computing</title>
   <id>urn:uuid:c13c8e4e-87af-5e7a-8dea-e68d91580eaa</id>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>Fully funded PhD student in solid-state nanopore detection system · University College Dublin (IE)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490435" rel="alternate" />
+    <id>urn:uuid:cb0c2ae2-7ec0-5f67-8040-80f227b85aae</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>University College Dublin · Ireland, IE · Deadline: 2027-01-29 · Topics: Electrical engineering
+
+Project: The project is funded by Research Ireland Investigators Programme, which is a flagship Research Ireland initiative with the principal objective of enabling excellent, frontiers research in any discipline, funding projects with the potential to push the boundaries of knowledge. This project...</summary>
+  </entry>
   <entry>
     <title>PhD Studentship: EPSRC Studentship - Grid Integration of Data Centres through Flexible Computing and Cooling · University of Birmingham (GB)</title>
     <link href="https://www.jobs.ac.uk/job/DUB782/phd-studentship-epsrc-studentship-grid-integration-of-data-centres-through-flexible-computing-and-cooling" rel="alternate" />
