@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: Electrical engineering</title>
   <id>urn:uuid:f77c2582-b187-546d-b4bf-19071aa0493e</id>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>PhD in Quantum Computing for Power Systems · Aalborg Universitet (DK)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490449" rel="alternate" />
+    <id>urn:uuid:793c6d8d-6be3-5f40-903f-0fae0914a0d6</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="electrical" label="Electrical engineering" />
+    <summary>Aalborg Universitet · Denmark, DK · Deadline: 2027-01-06 · Topics: Electrical engineering
+
+AAU Energy offers a three-year PhD stipend within the general study programme. The expected start date is 1 February 2027 or as soon as possible thereafter. The duration of the position is three years.Your work tasksThis PhD position focuses on the application of quantum computing to computational...</summary>
+  </entry>
   <entry>
     <title>Fully funded PhD student in solid-state nanopore detection system · University College Dublin (IE)</title>
     <link href="https://euraxess.ec.europa.eu/jobs/490435" rel="alternate" />
