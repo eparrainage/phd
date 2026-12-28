@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PhD offers: engineering, AI and computing</title>
   <id>urn:uuid:c13c8e4e-87af-5e7a-8dea-e68d91580eaa</id>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author>
     <name>PhD finder</name>
   </author>
+  <entry>
+    <title>Scientific Researcher (PhD track) – AI for Virtual Human Twins in Oncology · Champalimaud Foundation (PT)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490541" rel="alternate" />
+    <id>urn:uuid:ca8c3e96-3944-56b9-a2aa-bf5b04081626</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>Champalimaud Foundation · Portugal, PT · Deadline: 2027-02-28 · Topics: Artificial intelligence
+
+The Champalimaud Foundation is a private, non-profit biomedical research institution in Lisbon,Portugal. It is looking for a scientific researcher to join the Digital Surgery Lab (DSL), co-led by Dr. João Santinha.The DSL develops AI methods for oncological imaging that work reliably in real...</summary>
+  </entry>
+  <entry>
+    <title>PhD Research Fellowship in Law (ref 311238) · The Faculty of Law (NO)</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/490535" rel="alternate" />
+    <id>urn:uuid:650814ba-f16b-5095-bcd9-a97a363816be</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="ai" label="Artificial intelligence" />
+    <summary>The Faculty of Law · Norway, NO · Deadline: 2027-02-14 · Topics: Artificial intelligence
+
+The Department of Private Law has a vacant position as a PhD Research Fellow in Law. The position is part of the Norwegian Maritime AI Centre (MAI) funded by the Research Council of Norway (RCN).The research fellow will examine the application of the Convention on the International Regulations for...</summary>
+  </entry>
   <entry>
     <title>PhD in Quantum Computing for Power Systems · Aalborg Universitet (DK)</title>
     <link href="https://euraxess.ec.europa.eu/jobs/490449" rel="alternate" />
